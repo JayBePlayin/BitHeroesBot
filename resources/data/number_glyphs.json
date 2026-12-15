@@ -1,0 +1,1201 @@
+{
+ "about": "Digits of the game's pixel font cut from real screens (shades of gray, two hex digits a pixel) and labeled by eye. See bitbot/game/digits.py.",
+ "thresholds": {
+  "big": 170,
+  "small": 150,
+  "loot": 200,
+  "town": 160
+ },
+ "samples": {
+  "/": [
+   {
+    "width": 10,
+    "pixels": "3838383838251eb9c99a383838362822a2c6ff9a3838362b4e78e9ff7d7b3837264e5bffffa4692738222882ffffc7392230211cb2f6fbd01a1f34381bcde1ffa2251e363737a6ecff714d2234373737ffff76662732373737379f9f4127313535353535"
+   },
+   {
+    "width": 10,
+    "pixels": "3838383838251c79f4e638383838261db3c4ffeb3838362a2491b6ffb460383729515eeaff98931d38242c5dffffbf79232a211b98fafff23e1c2b3819c3cfffcd28192e373797d7ff945a1b30373737ffff8d8d212d37373737c0c05a222b3535353535"
+   },
+   {
+    "width": 10,
+    "pixels": "9393939374276375e8d9939393731932a9e8c1ac9393601e2ad9e8dba524935a3a61bde8e86d2136602f898ee8e84d4b4d8b1a5c99e8b482354e6c762fcee8b2ad1e3c6e7676e6e8e07d223676767676e8e845273d7676767676"
+   },
+   {
+    "width": 11,
+    "pixels": "383838383832193e7bffff383838382c1a19cafffff33838382a2350c7ecffc32838382e1d7f7fffff7e6f19382f1936a0ffffb1742429281a26ebffffea251c2a382275c0ffff9e2f192e37377785ffff77771d2e373737c5ffe5c04e232a37373737c5ffc8191b2b3535353535"
+   },
+   {
+    "width": 10,
+    "pixels": "38383838331c25baff9a383838301d22e3fff69a38382e2251caffff6929382d2582a3ffff504c292f1f798bffd176352c381a50b2ffb5a31b2837372ce0ffcba22026373737f6fff2711c2737373737ffff4123283535353535"
+   },
+   {
+    "width": 9,
+    "pixels": "38383833256a78ffc0383835215197ffb5a438361f38b7ffbea022341d21d6ffcf80202a1e30e8ffee5f1d2c3850d4ffff3e1c2e3737bcffe43a2130373737ffc5521b3237373737"
+   },
+   {
+    "width": 10,
+    "pixels": "38383838382a1ea8a88b383838382c1b86bbff8b3838382f4065e1ff8f8b38382a4247ffffb162263827246bffffcc392131251c93f1fed81a2034381fbad5ffb2231f363737b2d1ff89422135373737e2ff666325343737373785855f29313535353535"
+   },
+   {
+    "width": 9,
+    "pixels": "38383838382a1ea8a8383838382c1b86bbff3838382f4065e1ff8f38382a4247ffffb1623827246bffffcc3921251c93f1fed81a20341fbad5ffb2231f3637b2d1ff894221353737e2ff66632534373737"
+   },
+   {
+    "width": 10,
+    "pixels": "38383838382c215ad1d1383838382c238ca8fffb3838382e1d7d93ffcb763838311e52bfffaea11b382c2132eeffc3982127291c5af6fff4661c2938218cccfffb37252a3737a3a7ffca50282f373737beff9d7b1b2d37373737a6a69521293535353535"
+   },
+   {
+    "width": 11,
+    "pixels": "38383838382b2231c4ffc638383838261b48fcffffc6383838271f96bdffff783138372d1a779afff3786a2338273030e1ffdaba2b242e231a67feffffa71a1e32381bb4bcffff59331e36373775b6ffd57a552731373737ffffc0bf19233137373737f6ff871a1f323535353535"
+   },
+   {
+    "width": 11,
+    "pixels": "3838383838311b19b1ffc3383838382d1f29ddefffc33838382e256ba5fbff824b3838301d6a72ffff867b2338301930adfff6bb40232e2b1b26e9fffac7191e31382267c6ffff862a1d3537378c8dffff64622232373737a9ffd59f43283137373737a9d8c619202f3535353535"
+   },
+   {
+    "width": 10,
+    "pixels": "93939393934f1f32dee89393939353347ea9e8e89393936c196482e8e8779393501f25c7e8d0bb3e93432a5fd9e8e8a9191c541a9699e8e85d4423803753aae8cb895d3c5a7640e8e8cdc0192c567676c9e8e87c191f64767676e8e455542f6776767676"
+   }
+  ],
+  "0": [
+   {
+    "width": 7,
+    "pixels": "2dc9c9c9c9bb1da2fbffffffcba2fff67b7b7bffedfff52f2764ffedfff52f2a64ffedfff52f2a64ffedfff52f2164ffedffffa6a6a6ffed76f3ffffffbf762d9f9f9f9f9f1d"
+   },
+   {
+    "width": 7,
+    "pixels": "1cbdc9c9c9c928a2cffffffff7a2f2ff7b7b7bfafff2ff5f2833fafff2ff5f2a33fafff2ff5f2a33fafff2ff5f2133fafff2ffa6a6a6ffff76c4ffffffef761c9f9f9f9f9f28"
+   },
+   {
+    "width": 7,
+    "pixels": "59f4f4f4f4b81bc3ffffffffdbc3ffd1606074ffefffd1192674ffefffd1192674ffefffd1192674ffefffd1192274ffefffd797979bffef8dffffffffb88d59c0c0c0c0b81d"
+   },
+   {
+    "width": 8,
+    "pixels": "1c8ef4f4f4f4831cbdc4ffffffffc4bbc7ff9e6060a9ffbdc7ff9e201fa9ffbdc7ff9e201fa9ffbdc7ff9e201fa9ffbdc7ff9e201ea9ffbdc7ffab9797b3ffbd8d98ffffffff958d218ec0c0c0c08322"
+   },
+   {
+    "width": 8,
+    "pixels": "19aeffffffff8919e3f3ffffffffe6cbefff864646acffccefff86221eacffccefff86221eacffccefff86221eacffccefff86211eacffccefff958989afffcca4bfffffffffa9a41daedededede891e"
+   },
+   {
+    "width": 7,
+    "pixels": "228ec9c9c9c95da2a7ffffffffa2beff9a7b7bc6ffbeff96231bc5ffbeff96231bc5ffbeff96231bc5ffbeff96211bc5ffbeffafa6a6d3ff7692ffffffff76228e9f9f9f9f5d"
+   },
+   {
+    "width": 8,
+    "pixels": "228ec9c9c9c95d22a2a7ffffffffa28ebeff9a7b7bc6ff8ebeff96231bc5ff8ebeff96231bc5ff8ebeff96231bc5ff8ebeff96211bc5ff8ebeffafa6a6d3ff8e7692ffffffff7675228e9f9f9f9f5d26"
+   },
+   {
+    "width": 8,
+    "pixels": "3e85ffffffffdc3ed3fffff5f5f5ffffd3ffb9282860ffffd3ffb91a2660ffffd3ffb91a2660ffffd3ffb91a2660ffffd3ffb91a2360ffffd3ffba777777ffffbfc0fffffffff5c01a85ffffffffdc19"
+   },
+   {
+    "width": 8,
+    "pixels": "3ed5ffffffff8d3efffff6f5f5ffffdbffff682828b1ffdbffff68251bb1ffdbffff68251bb1ffdbffff68251bb1ffdbffff68231ab1ffdbffff7c7777b3ffdbc0efffffffffc0bf19d5ffffffff8d1a"
+   },
+   {
+    "width": 7,
+    "pixels": "33f3ffffffbf25f2fff6f6f6ffe5fff5352964ffedfff52f2a64ffedfff52f2a64ffedfff52f2964ffedfff5352964ffedf2fff6f6f6ffe533f3ffffffbf25"
+   },
+   {
+    "width": 10,
+    "pixels": "197fffffffffffff4919d9daffffffffffffd9cefffff894949497ffffd9fffff32c191962ffffd9fffff32c121662ffffd9fffff32c121662ffffd9fffff32c0f1562ffffd9fffff32c161862ffffd9fffff32c191962ffffd9fffffea1a1a1a3ffffd9cdcdffffffffffffcdca197fffffffffffff4919"
+   },
+   {
+    "width": 6,
+    "pixels": "6effffffff6affbda4a4dcffffac211cd0ffffac221cd0ffffac221cd0ffffac1f1cd0ffffcebcbce9ff6affffffff54"
+   },
+   {
+    "width": 7,
+    "pixels": "6aa1ffffffd66ac0ffa6a4a4fff6c0ff76233efff6c0ff76293efff6c0ff76293efff6c0ff76203efff6c0ffbdbcbcfff652a0ffffffd652"
+   },
+   {
+    "width": 7,
+    "pixels": "25a8a8a8a89f2086edffffffac86fff88f8f92ffd0fff6302574ffd0fff6302974ffd0fff6302974ffd0fff6302174ffd0ffffb2b2b2ffd064ebffffffa96425858585858520"
+   },
+   {
+    "width": 7,
+    "pixels": "39fffffffffa33e3ffffffffffe3fff8464648fefffff8312a37fefffff8312a37fefffff8312a37fefffff8312337fefffffa898989ffffa4ffffffffffa439dedededede33"
+   },
+   {
+    "width": 8,
+    "pixels": "275ea8a8a8a86f268086ffffffff8a8287ffbf8f8fb1ff9387ffbe1e20aeff9787ffbe1e20aeff9787ffbe1e20aeff9387ffbe1e20aeff9387ffd3b2b2c7ff936265ffffffff6f61275c858585856b27"
+   },
+   {
+    "width": 8,
+    "pixels": "2eb9ffffffffa32ef4ffffffffffffebffff8336369affeeffff83211f9affeeffff83211f9affeeffff83211f9affeeffff83211f9affeeffff8a70709dffeec5deffffffffd1c519b9ffffffffa31a"
+   },
+   {
+    "width": 7,
+    "pixels": "25a8a8a8a89f2086edffffffac86fff88f8f92ffd0fff6302574ffd0fff6302974ffd0fff6302974ffd0fff6302174ffd0ffffb2b2b2ffd064ebffffffa964"
+   },
+   {
+    "width": 7,
+    "pixels": "59ddddddddb81dadffffffffcbadffd2777782ffefffd1192574ffefffd1192674ffefffd1192674ffefffd1192574ffefffd3808089ffefa4ffffffffc6a459d5d5d5d5b81d"
+   },
+   {
+    "width": 8,
+    "pixels": "1999ffffffff9619d4e5ffffffffe3d1d9ff994b4b9dffd6d9ff9920209dffd6d9ff9920209dffd6d9ff9920209dffd6d9ff99201f9dffd6d9ffa18c8ca4ffd69fadffffffffab9f1e99d8d8d8d8961e"
+   },
+   {
+    "width": 8,
+    "pixels": "1a7474747474741d2eb9ffffffffa32ef4ffffffffffffebffff8336369affeeffff83211f9affeeffff83211f9affeeffff83211f9affeeffff83211f9affeeffff8a70709dffeec5deffffffffd1c519b9ffffffffa31a"
+   },
+   {
+    "width": 7,
+    "pixels": "5ea8a8a8a86f2686ffffffff8a82ffbf8f8fb1ff93ffbe1e20aeff97ffbe1e20aeff97ffbe1e20aeff93ffbe1e20aeff93ffd3b2b2c7ff9365ffffffff6f61"
+   },
+   {
+    "width": 9,
+    "pixels": "19c1ffffffffffd119d9f5ffffffffffffd9ffffbd949494b0ffffffffb4191919a4ffffffffb4190b19a4ffffffffb4190b19a4ffffffffb4190b19a4ffffffffb4190b19a4ffffffffb4191919a4ffffffffc5a1a1a1baffffcdebfffffffffff6cd19c1ffffffffffd119"
+   },
+   {
+    "width": 8,
+    "pixels": "19b8e8e8e8e8b119bddde8e8e8e8d7bde8e87b676780e8e8e8e87336337be8e8e8e87337337be8e8e8e87337337be8e8e8e873302d7be8e8e8e87319197be8e8e8e8c2c1c1c2e8e863b8e8e8e8e8b16319adadadadadad19"
+   }
+  ],
+  "1": [
+   {
+    "width": 4,
+    "pixels": "d4d4d4d4eeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffeeffffffc4c4c4c4"
+   },
+   {
+    "width": 4,
+    "pixels": "ffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffafffffffaf"
+   },
+   {
+    "width": 2,
+    "pixels": "ffffffffffffffffffffffffffffffffffffffffffffffff"
+   },
+   {
+    "width": 2,
+    "pixels": "ffdbffdbffdbffdbffdbffdbffdbffdb"
+   },
+   {
+    "width": 2,
+    "pixels": "ddc9ddc9ddc9ddc9ddc9ddc9ddc9ddc9ddc9cec7"
+   },
+   {
+    "width": 1,
+    "pixels": "c6c6c6c6c6c6c6c6c6b9"
+   },
+   {
+    "width": 3,
+    "pixels": "ffffd9ffffd9ffffd9ffffd9ffffd9ffffd9ffffd9ffffd9ffffd9ffffd9ffffd9ffffd9"
+   },
+   {
+    "width": 2,
+    "pixels": "f4d3ffd3ffd3ffd3ffd3ffd3ffd3ffd3ffd3c0be"
+   },
+   {
+    "width": 2,
+    "pixels": "ffffffffffffffffffffffffffffffffffffdede"
+   },
+   {
+    "width": 3,
+    "pixels": "9fffd79fffd79fffd79fffd79fffd79fffd79fffd79fffd79fffd79fded2"
+   },
+   {
+    "width": 2,
+    "pixels": "f4e0ffe0ffe0ffe0ffe0ffe0ffe0ffe0ffe0c0bf"
+   },
+   {
+    "width": 2,
+    "pixels": "b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b3b9"
+   },
+   {
+    "width": 2,
+    "pixels": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8adad"
+   },
+   {
+    "width": 3,
+    "pixels": "b4ffd9b4ffd9b4ffd9b4ffd9b4ffd9b4ffd9b4ffd9b4ffd9b4ffd9b4ffd9"
+   },
+   {
+    "width": 3,
+    "pixels": "c4ffc9c4ffc9c4ffc9c4ffc9c4ffc9c4ffc9c4ffc9c4ffc9c4ffc9c4ffc9"
+   },
+   {
+    "width": 3,
+    "pixels": "c7f49cc7ff9cc7ff9ec7ff9ec7ff9ec7ff9ec7ff9ec7ff9cc7ff9cbcc09c"
+   },
+   {
+    "width": 3,
+    "pixels": "e6ffffe6ffffe6ffffe6ffffe6ffffe6ffffe6ffffe6ffffe6ffffe6ffffe6ffffe6ffff"
+   },
+   {
+    "width": 2,
+    "pixels": "a8a8cfffcfffcfffcfffcfffcfffcfffcfff"
+   },
+   {
+    "width": 2,
+    "pixels": "a8a8cfffcfffcfffcfffcfffcfffcfffcfff8585"
+   },
+   {
+    "width": 3,
+    "pixels": "b6d1a1b6ffa1b6ffa2b6ffa2b6ffa2b6ffa2b6ffa2b6ffa2b6ffa2a5a699"
+   }
+  ],
+  "2": [
+   {
+    "width": 7,
+    "pixels": "c2c9c9c9c9c94acfffffffffffa27b7b7b7b7bd8ff224f4f4f4fd7ff28a1ffffffffcbcffdf4f3f3f34acfff8325252519cfffa9a6a6a6a6cfffffffffffff9f9f9f9f9f9f9f"
+   },
+   {
+    "width": 8,
+    "pixels": "afc9c9c9c9c96c22afffffffffffa3957b7b7b7b7bb7ff9d254d4f4f4fb7ff9d287fffffffffcb9daff6fcf3f3f36c1cafffa52525252421afffbaa6a6a6a697afffffffffffff9d9c9f9f9f9f9f9f94"
+   },
+   {
+    "width": 7,
+    "pixels": "e8f4f4f4f4f457f1ffffffffffc36060606060d3ff1d5e5e5e5ed3ff2cbaffffffffc5eafff7f6f6f657f1ff7228282821f1ff9a97979797f1ffffffffffffc0c0c0c0c0c0c0"
+   },
+   {
+    "width": 8,
+    "pixels": "bdf4f4f4f4f48e1cbdffffffffffc4bd60606060609effc8245c5e5e5e9effc82c82ffffffffc6bebdfbfff6f6f68e1cbdffaa2828282821bdffb39797979797bdffffffffffffc8bac0c0c0c0c0c0bc"
+   },
+   {
+    "width": 7,
+    "pixels": "e8e8e8e8e8cc63acacacacace8e81e19191948e8e838bdbdbdbde8e88de8e8e8e8cb51e8dd8282828219e8db312c2c2c2ce8e8e6e6e6e6e6e8e8e8e8e8e8e8"
+   },
+   {
+    "width": 7,
+    "pixels": "c6c6c6c6c6b01cc6c6c6c6c6c6a6474747474cc6c63c4c4c4c4ec6c644c6c6c6c6c6a2b9c6c6c6c6b01cc6ae3232323219c6af6161616161c6c6c6c6c6c6c6b9b9b9b9b9b9b9"
+   },
+   {
+    "width": 10,
+    "pixels": "e9ffffffffffffff6d19e9ffffffffffffffd9d794949494949494fffffa1919191919193efffffa175b9999999999fffffa195bffffffffffffd4d3d7e0ffffffffffff6d19e9ffff8c8c8c8c8c6c18e9ffff50191919191919e9ffffa1a1a1a1a1a1a1e9fffffffffffffffffae9fffffffffffffffffa"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffb119ffffffffffffffedd9949494949494c9ffff191919191919c4ffff199999999999ccffff1be0ffffffffffe8d4e0ffffffffffffb119ffffa08c8c8c8c8c19ffff94191919191919ffffaea1a1a1a1a1a1ffffffffffffffffffffffffffffffffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "ffffffffffff3cffffffffffffe34646464646f5ff306d6d6d6df5ff34f7ffffffffbffffff9f9f9f33cffff3a2b2b2b19ffff8989898989ffffffffffffffdedededededede"
+   },
+   {
+    "width": 8,
+    "pixels": "c0ffffffffffba19c0fffffffffff8e346464646467afffb23656d6d6d81fffb317cffffffffdabfc0fffff9f9f9ba1ac0ffb82b2b2b2b1dc0ffb98989898989c0fffffffffffffbbfdedededededede"
+   },
+   {
+    "width": 9,
+    "pixels": "fffffffffffffff22bffffffffffffffffd99494949494949dffff19191919191980ffff199299999999a1ffff199dffffffffffffd4e0e9fffffffffff22bffffd98c8c8c8c8c2bffffd7191919191919ffffe3a1a1a1a1a1a1ffffffffffffffffffffffffffffffffffff"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffffffffffffff8d19ccffffffffffffff9f93cadadadadadadaffffff1919191919191ee6ffff14325353535353e6ffff193bffffffffffffffff9b9bffffffffffff8d49ccffffd2d2d2d2d28d19ccffff70191919191919ccffff745b5b5b5b5b5bccffffffffffffffffffccffffffffffffffffffc9cbcbcbcbcbcbcbcbcb"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffd119ffffffffffffffd493dadadadadadae6ffff191919191919a4ffff195353535353a4ffff19c1ffffffffffffff9bcbffffffffffd149ffffe8d2d2d2d2cb19ffffb4191919191919ffffb55b5b5b5b5b5bffffffffffffffffffffffffffffffffffffcbcbcbcbcbcbcbcbcb"
+   },
+   {
+    "width": 10,
+    "pixels": "ffffffffffffffff4b19ffffffffffffffff9393dadadadadadadaffffdb19191919191960ffffdb184f5353535360ffffdb197dffffffffffffffdb9ba3ffffffffffff5349ffffffd2d2d2d2d24b15fffff52e191919191916fffff55b5b5b5b5b5b5bffffffffffffffffffdbffffffffffffffffffdbcbcbcbcbcbcbcbcbcbca"
+   },
+   {
+    "width": 8,
+    "pixels": "a7c6c6c6c6c68119a7c6c6c6c6c6aea5474747474773c6b2214c4c4c4c73c6b22075c6c6c6c6aba2a7bdc6c6c6c68119a7c67f323232321ea7c6826161616161a7c6c6c6c6c6c6b2a7b9b9b9b9b9b9b2"
+   },
+   {
+    "width": 8,
+    "pixels": "d6ffffffffffd93ed6f5f5f5f5f5ffff282828282863ffff217a7f7f7f80ffff3688ffffffffefb8d6fffffdfdfdd919d6ffb62f2f2f2f19d6ffb77777777777d6ffffffffffffffd6ffffffffffffff"
+   },
+   {
+    "width": 10,
+    "pixels": "ffffffffffffffff4919ffffffffffffffffd9ce94949494949497ffffd919191919191962ffffd9197f999999999cffffd9197fffffffffffffd4cce0e1ffffffffffff4919fffff68c8c8c8c8c4818fffff32c191919191919fffffea1a1a1a1a1a1a1ffffffffffffffffffd9ffffffffffffffffffd9"
+   },
+   {
+    "width": 7,
+    "pixels": "deffffffffff3bdef6f6f6f6fff2292929292ee6ff1f9fa3a3a3f0ff79b1ffffffff79deffa4a3a3a33bdeff7329292929defff7f6f6f6f6deffffffffffff"
+   },
+   {
+    "width": 8,
+    "pixels": "afffffffffff6c25aff6f6f6f6fff29d2929292929b7ff9d257fa3a3a3c4ff9d798affffffff7e79afffb8a3a3a36c26afffa52929292929affffff6f6f6f69dafffffffffffff9d"
+   },
+   {
+    "width": 7,
+    "pixels": "dde8e8e8e8e866acacacacaccee82819191919b6e827a8bdbdbddbe88dafe8e8e8e85edde8878282825edde86e2c2c2c2cdde8e6e6e6e6e6dde8e8e8e8e8e8"
+   },
+   {
+    "width": 7,
+    "pixels": "dddddddddddd3eddddddddddddb84d4d4d4d4dcddd2353535353cddd2cceddddddddb4cfdddddddddd3edddd4036363625dddd6a6a6a6a6addddddddddddddcecececececece"
+   },
+   {
+    "width": 6,
+    "pixels": "ffffffffff6aa4a4a4a4d6ff35383838caff63ffffffffd5edfceeeeee4bffb32222221bffd2bcbcbcbcffffffffffff"
+   },
+   {
+    "width": 6,
+    "pixels": "ffffffffff73a4a4a4a4b8ff20383838a5ff3effffffffd5edffeeeeee71ffd622222220ffeebcbcbcbcffffffffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "a9ffffffffef6a9da4a4a4a4f5ff233838383becff2188ffffffffd5a9eeefeeeee529a9ff8f2222221ea9ffbdbcbcbcbca9ffffffffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "dcffffffffbb6aa4a4a4a4a4ffd9213838385bffd921bdffffffebd4dbffeeeeeebb1ddcff592222221fdcffbcbcbcbcbcdcffffffffffd9"
+   },
+   {
+    "width": 7,
+    "pixels": "ffffffffff8f6aa4a4a4a4a8ffaf1c38383888ffaf27e8ffffffd7afedffeeeeee8e1dfff33022222220ffffbcbcbcbcafffffffffffffaf"
+   },
+   {
+    "width": 7,
+    "pixels": "a8a8a8a8a89723ffffffffffa1868f8f8f8f95ffc41e44444480ffc435f8ffffffd8c0f1fff0f0f09c1cffea2c23232320fff9b2b2b2b2b2ffffffffffffc485858585858585"
+   },
+   {
+    "width": 7,
+    "pixels": "a8a8a8a8a8a828cdfffffffff0868f8f8f8f8ff5ff2244444444f3ff24a6ffffffffd0cdfbf1f0f0e528cdff772323231dcdffb2b2b2b2b2cdffffffffffff85858585858585"
+   },
+   {
+    "width": 8,
+    "pixels": "89a8a8a8a8a86c2589ffffffffff8981898f8f8f8fb3ff8f263f444444b1ff8f2460ffffffffd08f89f1fff0f0f06c1c89ffbc232323212089ffd1b2b2b2b28e89ffffffffffff8f8185858585858580"
+   },
+   {
+    "width": 13,
+    "pixels": "cacacacacacacacacacac71919ffffffffffffffffffffdb1919ffffffffffffffffffffe09797ffffffffffffffffffffffffff6f6f6f6f6f6f6f6f6fffffffff19191919191919193affffffff191931313131313140ffffffff1935edffffffffffffffffffff1937fdffffffffffffffffd4d4d0d0ffffffffffffffffdb1a19ffffffffffffffffffffdb1919ffffffdf3b3535353535351919ffffffdf191919191919191919ffffffdf6b6b6b6b6b6b6b6b6bffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcecececececececececececece"
+   },
+   {
+    "width": 6,
+    "pixels": "a8a8a8a8a86cffffffffff898f8f8f8fb3ff3f444444b1ff60ffffffffd0f1fff0f0f06cffbc23232321ffd1b2b2b2b2ffffffffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "9aa8a8a8a8a854a1ffffffffff868f8f8f8f8fc9ff2543444444c7ff2478ffffffffd0a1f2f9f0f0f054a1ffa52323231aa1ffc1b2b2b2b2a1ffffffffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "a8a8a8a8a89723ffffffffffa1868f8f8f8f95ffc41e44444480ffc435f8ffffffd8c0f1fff0f0f09c1cffea2c23232320fff9b2b2b2b2b2ffffffffffffc4"
+   },
+   {
+    "width": 7,
+    "pixels": "a8a8a8a8a8a828cdfffffffff0868f8f8f8f8ff5ff2244444444f3ff24a6ffffffffd0cdfbf1f0f0e528cdff772323231dcdffb2b2b2b2b2cdffffffffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "9aa8a8a8a8a854a1ffffffffff868f8f8f8f8fc9ff2543444444c7ff2478ffffffffd0a1f2f9f0f0f054a1ffa52323231aa1ffc1b2b2b2b2a1ffffffffffff85858585858585"
+   },
+   {
+    "width": 7,
+    "pixels": "d1d1d1d1d1be1cffffffffffd0a87676767676fff12652525264fff136f8ffffffe8caf6fff4f4f4c11bfff2332626261efffba3a3a3a3a3fffffffffffff1a6a6a6a6a6a6a6"
+   },
+   {
+    "width": 7,
+    "pixels": "dddddddddddd57f1ffffffffffad7777777777d4ff1e47474747d3ff19baffffffffdbe3f7ffffffff57f1ff723e3e3e35f1ff8880808080f1ffffffffffffd5d5d5d5d5d5d5"
+   },
+   {
+    "width": 8,
+    "pixels": "9aa8a8a8a8a85424a1ffffffffff86678f8f8f8f8fc9ff6b2543444444c7ff7d2478ffffffffd07da1f2f9f0f0f0541da1ffa52323231a21a1ffc1b2b2b2b26ba1ffffffffffff6b8585858585858566"
+   },
+   {
+    "width": 8,
+    "pixels": "bcdddddddddd8e1fbdffffffffffb0ad7777777777a1ffc824464747479effc81982ffffffffddc5bde5ffffffff8e19bdffaa3e3e3e3e23bdffac8080808080bdffffffffffffc8bcd5d5d5d5d5d5c3"
+   },
+   {
+    "width": 8,
+    "pixels": "d9ffffffffff9619d9ffffffffffe3d14b4b4b4b4b9cffd6206a6a6a6a9effd63099ffffffffc5bfd9fffef8f8f8961cd9ff9a2a2a2a2a21d9ffa18c8c8c8c8cd9ffffffffffffd6cfd8d8d8d8d8d8ce"
+   },
+   {
+    "width": 8,
+    "pixels": "ffffffffffff6531ffffffffffffffb33131313131d5ffb32d77777777d6ffb331f3ffffffffbfb3feffffffffff651bffff473333333324ffff757575757575ffffffffffffffb3ffffffffffffffb3"
+   },
+   {
+    "width": 8,
+    "pixels": "cfffffffffff4a23cff6f6f6f6fff26d2929292929d7ff712197a3a3a3e2ff7b79a3ffffffff7961cfffa6a3a3a34a25cfff832929292926cffff7f6f6f6f66dcfffffffffffff6d"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffffffffffffff8d19ccffffffffffffffc4c3abababababababf6ffff1919191919191ee6ffff12398282828282e8ffff193bffffffffffffece9c9cbffffffffffff8d1accffffa7a3a3a3a38d19ccffff70191919191919ccffff928a8a8a8a8a8accffffffffffffffffffccffffffffffffffffff"
+   },
+   {
+    "width": 8,
+    "pixels": "e8e8e8e8e8e85f1fe8e8e8e8e8e8a9a67777777777c7e8ab1920202025c6e8ab3ed8d9d9d9e8e8ab98e8e8e8e8e85f44e8e8898989895f3ce8e5321919191919e8e8c9c9c9c9c9abe8e8e8e8e8e8e8ab"
+   },
+   {
+    "width": 8,
+    "pixels": "e8e8e8e8e8e88719e8e8e8e8e8e8c0bc6767676767a6e8d51929292929a5e8d52ddae2e2e2e8e8d59be8e8e8e8e8873fe8e88b8b8b8b8427e8e8481919191919e8e8c1c1c1c1c1c0e8e8e8e8e8e8e8d5adadadadadadadad"
+   }
+  ],
+  "3": [
+   {
+    "width": 13,
+    "pixels": "d4d4d4d4d4d4d4d4d4d4d44619ffffffffffffffffffffff4619ffffffffffffffffffffffa2a1ffffffffffffffffffffffffff656565656565656565d0ffffff191919191919191919cfffffff2b2b2419393b3b3b3dcfffffff383823198dffffffffffffffff383823198dffffffffffffffff383823198dffffffffffffffff383823198dfbfbfbfbffffffff282824192a2b2b2b30cfffffff191919191919191919cfffffff747474747474747474d1ffffffffffffffffffffffffffffffffffffffffffffffffffffff9291ffffffffffffffffffffff4619c4c4c4c4c4c4c4c4c4c4c44619"
+   },
+   {
+    "width": 7,
+    "pixels": "c9c9c9c9c9c937ebffffffffffa27b7b7b7b7bebff27264e4f4feaff382587ffffffff382587f3f3ffff212225252eeaffa6a6a6a6a6f5ffebfffffffffe769f9f9f9f9f9f37"
+   },
+   {
+    "width": 8,
+    "pixels": "cfdddddddddd8019d0ddddddddddbcb04d4d4d4d4d8eddb82b294a53538eddb83a2759ddddddddb8332459ddddddddb823243436368eddb86a6a6a6a6a91ddb8d0dddddddddda19ec9cecececece801d"
+   },
+   {
+    "width": 10,
+    "pixels": "ffffffffffffffff4919ffffffffffffffffd9ce94949494949497ffffd919191919191962ffffd90c0f199799999cffffd9090f19beffffffffffd9000a19beffffffffffd91012198c8c8c90ffffd919191919191962ffffd9a1a1a1a1a1a1a3ffffd9ffffffffffffffffcdcaffffffffffffffff4919"
+   },
+   {
+    "width": 10,
+    "pixels": "d4ffffffffffffff8d19d4ffffffffffffff9f93cddadadadadadaffffff1919191919191ee6ffff1010184d535353e6ffff090a1879ffffffffffff00021879ffffffffffff00021879d2d2d2ffffff1414151919191ee6ffff5b5b5b5b5b5b5be6ffffd4ffffffffffffffffffd4ffffffffffffff8d41cacbcbcbcbcbcbcb8d19"
+   },
+   {
+    "width": 8,
+    "pixels": "b3c9c9c9c9c96c22b6ffffffffffa3917b7b7b7b7bb7ff9a2727324f4fb7ff9d382b53ffffffff9d382b53f3f3ffff9d21211a2525b7ff9da2a6a6a6a6c6ff9db6ffffffffff7b769c9f9f9f9f9f6c25"
+   },
+   {
+    "width": 7,
+    "pixels": "dddddddddddd3eddddddddddddb84d4d4d4d4dcddd2b1e535353cddd391d9adddddddd321c9adddddddd231f363636cddd6a6a6a6a6acedddddddddddddd9ececececececd3e"
+   },
+   {
+    "width": 7,
+    "pixels": "fffffffffffa33ffffffffffffe34646464648feff2c1b6d6d6dffff341ac3ffffffff341ac3f9f9ffff231f2b2b37feff8989898989ffffffffffffffffa4dededededede33"
+   },
+   {
+    "width": 8,
+    "pixels": "e7f4f4f4f4f4641ceeffffffffffc39e6060606060c7ff9e2a26595e5ec7ff9e382676ffffffff9e382676f6f6ffff9e2223282828c7ff9e9797979797cdff9eefffffffffff8d8dc0c0c0c0c0c06422"
+   },
+   {
+    "width": 8,
+    "pixels": "c3fffffffffff53ec3f5f5f5f5f5ffff282828282846ffff2e2d1d7f7f7fffff382e23eaffffffff382e23e6fdfdffff23231a2f2f46ffff777777777777ffffc3ffffffffffffc0c3fffffffffff02e"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffd119ffffffffffffffffd9949494949494b1ffff191919191919a5ffff763e38999999b4ffff863e38ffffffffffff001138ffffffffffff0511378c8c8cadffff191919191919a5ffffa1a1a1a1a1a1bafffffffffffffffffff6cdffffffffffffffd119"
+   },
+   {
+    "width": 7,
+    "pixels": "bdc9c9c9c9c95dc5ffffffffffa27b7b7b7b7bc6ff2727434f4fc6ff382a61ffffffff382a61f3f3ffff21211c2525c6ffa6a6a6a6a6d3ffc5ffffffffff769f9f9f9f9f9f5d"
+   },
+   {
+    "width": 7,
+    "pixels": "eef4f4f4f4f44cffffffffffffc36060606060ddff2a245d5e5eddff38228effffffff38228ef6f6ffff222228282cddff9797979797e4ffffffffffffff8dc0c0c0c0c0c04c"
+   },
+   {
+    "width": 8,
+    "pixels": "b7f4f4f4f4f49b1cb7ffffffffffcbc0606060606091ffd32a2a2b5e5e91ffd3382d42ffffffffd3382d42f2f6f9ffd322221b282891ffd39697979797a1ffd3b7ffffffffffa28db3c0c0c0c0c09b20"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffd119ffffffffffffffffd9949494949494b0ffff191919191919a4ffff0c1338999999b4ffff091338ffffffffffff001038ffffffffffff0510368c8c8cacffff191919191919a4ffffa1a1a1a1a1a1b9fffffffffffffffffff6cdffffffffffffffd119"
+   },
+   {
+    "width": 10,
+    "pixels": "d5ffffffffffffff8d19d5ffffffffffffffdad994949494949494ebffff1919191919191ee6ffff76721e78999999eeffff867b1e7affffffffffff0002187affffffffffff050518758c8c8ce9ffff1919191919191ee6ffffa1a1a1a1a1a1a1f2ffffd5ffffffffffffffcdcdd5ffffffffffffff8d19"
+   },
+   {
+    "width": 10,
+    "pixels": "d6ffffffffffffff8c19d6ffffffffffffffdad994949494949494ecffff1919191919191fe7ffff76721d78999999eeffff867a1d7affffffffffff863e1b7affffffffffff703a1b768c8c8ce9ffff1919191919191fe7ffffa1a1a1a1a1a1a1f2ffffd6ffffffffffffffcdcdd6ffffffffffffff8c19"
+   },
+   {
+    "width": 13,
+    "pixels": "d4d4d4d4d4d4d4d4d4d4d44619ffffffffffffffffffffff4619ffffffffffffffffffffffa2a1ffffffffffffffffffffffffff656565656565656565d0ffffff191919191919191919cfffffff2b2b2419393b3b3b3dcfffffff383823198dffffffffffffffff383823198dffffffffffffffff383823198dffffffffffffffff383823198dfbfbfbfbffffffff282824192a2b2b2b30cfffffff000019191919191919cfffffff000074747474747474d1ffffff0000ffffffffffffffffffffff5353000000ffffffffffff92915353000000ffffffffffff46195353000000c4c4c4c4c4c44619"
+   },
+   {
+    "width": 7,
+    "pixels": "a2fffffffffc6a98a4a4a4a4eaff2323293838dfff382c5effffffff382c5eeeeeffff20201c2222dfffa0bcbcbcbcf5ffa2fffffffffc52"
+   },
+   {
+    "width": 7,
+    "pixels": "a8a8a8a8a8a81aefffffffffd7868f8f8f8f8ffffd262544444bfffd38239afffffffd38239af0f0fffd2121232346fffdb2b2b2b2b2fffdefffffffffd5648585858585851a"
+   },
+   {
+    "width": 8,
+    "pixels": "93a8a8a8a8a8662796ffffffffff867e8e8f8f8f8fb7ff8626261a4444b7ff86382e44ffffffff86382e44f0f0ffff8f21211e2323b7ff8f94b2b2b2b2cdff8f96ffffffffff66648585858585856428"
+   },
+   {
+    "width": 8,
+    "pixels": "d2ffffffffffb019d2fffffffffff4e3464646464684fff12c2a3a6d6d89fff1382b48fffffffff1382b48f6f9fbfff12323192b2b84fff1898989898994fff1d2ffffffffffc1a4cbdededededeb01c"
+   },
+   {
+    "width": 10,
+    "pixels": "d4ffffffffffffff8d19d4ffffffffffffffdad994949494949494ebffff1919191919191ee6ffff0c0c1877999999edffff090a1879ffffffffffff00021879ffffffffffff131319748c8c8ce8ffff1919191919191ee6ffffa1a1a1a1a1a1a1f1ffffd4ffffffffffffffcdcdd4ffffffffffffff8d19"
+   },
+   {
+    "width": 7,
+    "pixels": "c6c6c6c6c69219c6c6c6c6c6b7a64747474762c6c32b234c4c62c6c32d35c6c6c6c6c32935c4c6c6c6c32319323262c6c3616161616cc6c3c6c6c6c6c6a48eb9b9b9b9b9921b"
+   },
+   {
+    "width": 13,
+    "pixels": "ffffffffffffffffffffdb1919ffffffffffffffffffffdb2e22fffffffffffffffffffffff3efe3e3e3e3e3e3e3e3e3ffffffff19191919191919193dffffffff19191a19191919193affffffff35351c198f8f8f8f8fffffffff38361c19c4ffffffffffffffff38361c19c4ffffffffffffffff38361c19c4ffffffffffffffff38351c19a0aaaaaaaaffffffff1d1d1d19191919193affffffff19191919191919193affffffffc8c8c8c8c8c8c8c8c8ffffffffffffffffffffffffffffffffffffffffffffffffffffffdb3f3dffffffffffffffffffffdb1919"
+   },
+   {
+    "width": 13,
+    "pixels": "ffffffffffffffffffffff4619ffffffffffffffffffffff4622fffffffffffffffffffffff3f3e1e3e3e3e3e3e3e3e3ffffffff19191919191919191bcfffffff19191b191919191919cfffffff35352319868f8f8f8fd2ffffff383823198dffffffffffffffff383823198dffffffffffffffff383823198dffffffffffffffff383823198aaaaaaaaae3ffffff1d1d1f191919191919cfffffff191919191919191919cfffffffc8c8c8c8c8c8c8c8c8f6ffffffffffffffffffffffffffffffffffffffffffffffffffffff463dffffffffffffffffffffff4619"
+   },
+   {
+    "width": 13,
+    "pixels": "d0d0d0d0d0d0d0d0d0d0cd1919ffffffffffffffffffffdb1919ffffffffffffffffffffe49d9dffffffffffffffffffffffffff686868686868686868ffffffff19191919191919193affffffff2a2a1d193838383841ffffffff38361c19c2ffffffffffffffff38361c19c4ffffffffffffffff38361c19c4ffffffffffffffff38361c19c2fefefefeffffffff29291e192f2f2f2f40ffffffff19191919191919193affffffff717171717171717171ffffffffffffffffffffffffffffffffffffffffffffffffffffffde9595ffffffffffffffffffffdb1919c7c7c7c7c7c7c7c7c7c7c41919"
+   },
+   {
+    "width": 6,
+    "pixels": "a8a8a8a8a866ffffffffff868f8f8f8fb7ff261a4444b7ff2e44ffffffff2e44f0f0ffff211e2323b7ffb2b2b2b2cdffffffffffff66"
+   },
+   {
+    "width": 7,
+    "pixels": "a8a8a8a8a8a81aefffffffffd7868f8f8f8f8ffffd262544444bfffd38239afffffffd38239af0f0fffd2121232346fffdb2b2b2b2b2fffdefffffffffd564"
+   },
+   {
+    "width": 7,
+    "pixels": "d1d1d1d1d1c01cffffffffffd4a87676767676fff5281e525262fff5361cc8fffffff5361cc7f4f4fff52120262660fff5a3a3a3a3a3fff5ffffffffffc57ba6a6a6a6a6a61c"
+   },
+   {
+    "width": 8,
+    "pixels": "cdf4f4f4f4f4831ccfffffffffffc4bb6060606060a9ffbd2a2a445e5ea9ffbd382a58ffffffffbd382a58f6f6ffffbd2222192828a9ffbd9797979797b3ffbdcfffffffffff958dbcc0c0c0c0c08322"
+   },
+   {
+    "width": 8,
+    "pixels": "f3ffffffffff8f19f2ffffffffffe7d04646464646a6ffd12c275b6d6da7ffd1382667ffffffffd1382667f9f9ffffd123232b2b2ba6ffd18989898989aaffd1f3ffffffffffaaa4dededededede8f1e"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffd119ffffffffffffffffd9949494949494b0ffff191919191919a4ffffd86438999999b4fffff96438fffffffffffff96438ffffffffffffcb65368c8c8cacffff191919191919a4ffffa1a1a1a1a1a1b9fffffffffffffffffff6cdffffffffffffffd119"
+   },
+   {
+    "width": 10,
+    "pixels": "ffffffffffffffff4b19ffffffffffffffffd9ce94949494949496ffffdb19191d19191960ffffdbd8a3199699999bffffdbf9a319bbffffffffffdbf9a319bbffffffffffdbcba3198c8c8c8fffffdb19191919191960ffffdba1a1a1a1a1a1a3ffffdbffffffffffffffffcdcaffffffffffffffff4b19"
+   },
+   {
+    "width": 10,
+    "pixels": "d5ffffffffffffff8d19d5ffffffffffffff9f93cddadadadadadaffffff1919191919191ee6ffff5757234d535353e6ffff867b1e7affffffffffff0002187affffffffffff0002187ad2d2d2ffffff1414151919191ee6ffff5b5b5b5b5b5b5be7ffffd5ffffffffffffffffffd5ffffffffffffff8d41cacbcbcbcbcbcbcb8d19"
+   },
+   {
+    "width": 10,
+    "pixels": "ffffffffffffffff4b19ffffffffffffffff9393dadadadadadadaffffdb19191919191960ffffdb10101953535360ffffdb091019bbffffffffffdb000a19bbffffffffffdb000a19b9d2d2d2ffffdb14141719191960ffffdb5b5b5b5b5b5b64ffffdbffffffffffffffffffdbffffffffffffffff5241cbcbcbcbcbcbcbcb4b19"
+   },
+   {
+    "width": 7,
+    "pixels": "e8e8e8e8e8a563acacacacace8da282b191971e8da6e2fbdbdbee8da6e2fe2e8e8e8da592f828287e8da2c2c2c2c71e8dae6e6e6e6e6e8d4e8e8e8e8e8a527"
+   }
+  ],
+  "4": [
+   {
+    "width": 13,
+    "pixels": "fdfffff33c19221919deffffffffffffff3c19221919deffffffffffffff3c19221919deffffffffffffff3c19221919deffffffffffffff3c19211919deffffffffffffff3c19191919deffffffffffffff7070707070deffffffffffffffffffffffffffffffff9595ddffffffffffffffffffff1919d9ffffffffffffffffffff1919c4c8c8c8c8c8c8ffffffff1b1919191919191919deffffff221c1b1b1b1b1b1919deffffff282828282828261919deffffff282828282828261919deffffff282828282828261919deffffff282828282828261919deffffff"
+   },
+   {
+    "width": 8,
+    "pixels": "afc9a5211eb7c99dafffa5211eb7ff9dafffa5211eb7ff9dafffa54f4fb7ff9dafccffffffffff9d1c7ff3f3f3ffff9d2825252525b7ff9d373232321eb7ff9d373737371eb7ff9d353535351e9f9f94"
+   },
+   {
+    "width": 13,
+    "pixels": "d4d4d4d419192c193ad4d4d4d4ffffffdf19192c193affffffffffffffdf19192c193affffffffffffffdf19192c193affffffffffffffdf19192c193affffffffffffffdf191919193affffffffffffffdf3e3b3b3b41ffffffffffffffffffffffffffffffffffcbcbffffffffffffffffffffff1936fdffffffffffffffffffff1935ebfbfbfbfbfbfbffffffff19192b2b2b2b2b2b40ffffffff24191919191919193affffffff3833323232322e193affffffff3838383838382e193affffffff3838383838382e193affffffff3838383838382e193affffffff3838383838382e193ac4c4c4c4"
+   },
+   {
+    "width": 6,
+    "pixels": "ffa0251bddffffa0251bddffffa01e1cddffffdbd1d1ffff75ffffffffff50535353ddff3030301bddff3a3a381bddff"
+   },
+   {
+    "width": 8,
+    "pixels": "c0e88c372f9ae8b3c0e88c372f9ae8b3c0e88c1d1d9ae8b3c0e8c3bdbdcae8b3518ae8e8e8e8e8b331828282829ee8b3533838382a9ae8b376767676299ae8b376767676299ae8b3"
+   },
+   {
+    "width": 7,
+    "pixels": "dde86e491db6e8dde86e491db6e8dde86e1d19b6e8dde8bebdbddbe851a8e8e8e8e8e82382828282b7e84a3838381cb6e87676766c1cb6e87676766c1cb6e8"
+   },
+   {
+    "width": 7,
+    "pixels": "c4c97f2619c7c9d3ff7f2619dbffd3ff7f2619dbffd3ff7f4f4fdbffc6d8ffffffffff1ca5f3f3f3ffff2325252527dbff3732323119dbff3737373319dbff35353531199f9f"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffff7019161ee6ffffccffff7019161ee6ffffccffff7019161ee6ffffccffff7019191ee6ffffccffff9e999999eeffffcad4ffffffffffffffff193bffffffffffffffff153b8c8c8c8c8ce9ffff1318191919191ee6ffff1212131313161ee6ffff1212121212161ee6ffff121212ffff7e1ee6ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "fffff32c161862ffffd9fffff32c161862ffffd9fffff32c161862ffffd9fffff32c191962ffffd9fffffa9999999cffffd9d4d5ffffffffffffffd9197fffffffffffffffd9197d8c8c8c8c90ffffd915191919191962ffffd912131313131862ffffd912121212121862ffffd91212ffffff3962ffffd9"
+   },
+   {
+    "width": 7,
+    "pixels": "c6c6322c29bec6c6c6322c29bec6c6c6322a29bec6c6c64c4c4cbec6a2c6c6c6c6c6c62abdc6c6c6c6c61932323232bec62b2a2a2a29bec63333332a29bec63333332a29b5b9"
+   },
+   {
+    "width": 7,
+    "pixels": "c6981a265ac6c6c6981a265ac6c6c6981a265ac6c6c6984c4c5ac6c6a2c6c6c6c6c6c65cc6c6c6c6c6c6323232325ac6c62a2a2a235ac6c6333333235ac6c6333333235ab9b7"
+   },
+   {
+    "width": 10,
+    "pixels": "fffff52e171860ffffdbfffff52e171860ffffdbfffff52e171860ffffdbfffff52e191960ffffdbfffffd9999999bffffdbd4d5ffffffffffffffdb197dffffffffffffffdb187b8c8c8c8c8fffffdb10191919191960ffffdb0003031f1f1a60ffffdb00000020201a60ffffdb00000020201a60ffffdb"
+   },
+   {
+    "width": 8,
+    "pixels": "bbf4ac1f219cf4c9bbffac1f219cffc9bbffac1f219cffc9bbffac5e5e9cffc9bac6ffffffffffc91c80f6f6f6fcffc926282828289cffc937303030219cffc937373737219cffc935353535209cc0bc"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb4191519a4ffffffffb4191519a4ffffffffb4191519a4ffffffffb4191919a4ffffffffc0999999b4ffffd4f1ffffffffffffff19c1ffffffffffffff198c8c8c8c8cacffff151919191919a4ffff0103030b0e19a4ffff000000090e19a4ffff000000090e19a4ffff"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb4191519a5ffffffffb4191519a5ffffffffb4191519a5ffffffffb4191919a5ffffffffbf999999b4ffffd4f2ffffffffffffff19c2ffffffffffffff198c8c8c8c8cadffff171919191919a5ffff131313131419a5ffff121212121419a5ffff1212ffffbf19a5ffff"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb1199b19a7ffffffffb1199b19a7ffffffffb1199b19a7ffffffffb1193419a7ffffffffb1535353a7ffffffffffffffffffffff49c4ffffffffffffff19c4d2d2d2d2e0ffff191919191919a7ffff3632320a0a19a7ffff434343000719a7ffff434343000719a7ffff434343000719a7cbcb"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb4191519a4ffffffffb4191519a4ffffffffb4191519a4ffffffffb4191519a4ffffffffb4535353a4ffffffffffffffffffffff49c1ffffffffffffff19c1d2d2d2d2dfffff191919191919a4ffff080a0a1d1d19a4ffff000000201e19a4ffff000000201e19a4ffff000000090e19a4cbcb"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffff7018161ee6ffffccffff7018161ee6ffffccffff7018161ee6ffffccffff7018151ee6ffffccffff70535353e6ffffccffffffffffffffffff4950ffffffffffffffff123bd2d2d2d2d2ffffff0f19191919191ee6ffff010a0a1d1d1c1ee6ffff00000020201c1ee6ffff00000020201c1ee6ffff0000000909121ecacbcb"
+   },
+   {
+    "width": 7,
+    "pixels": "fffa342781ffb6fffa342781ffb6fffa3d3881ffb6d5ffffffffffb61dddeeeeefffb61f22222281ffb63734342781ffb63737372781ffb6"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffff702c7b1ee6ffffccffff702c7b1ee6ffffccffff702c7b1ee6ffffccffff7019191ee6ffffccffff9e999999eeffffcad4ffffffffffffffff193bffffffffffffffff113b8c8c8c8c8ce9ffff0b18191919191ee6ffff0607080808111ee6ffff0606060606111ee6ffff0606060606111ee6ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffff7018161ee6ffffccffff7018161ee6ffffccffff7018161ee6ffffccffff7017131ee6ffffccffff70535353e6ffffccffffffffffffffffff4950ffffffffffffffff563bd2d2d2d2d2ffffff7719191919191ee6ffff845d5a0a0a0e1ee6ffff86868600000e1ee6ffff86868600000e1ee6ffffbebebe00000e1ecacbcb"
+   },
+   {
+    "width": 10,
+    "pixels": "fffff32c6e3862ffffd9fffff32c6e3862ffffd9fffff32c6e3862ffffd9fffff32c412d62ffffd9fffff353535362ffffd9ffffffffffffffffffd9497fffffffffffffffd9197fd2d2d2d2d2ffffd915191919191962ffffd90a0e0e0e0e1662ffffd906060606061662ffffd906060606061662ffffd906060606061662cbcbca"
+   },
+   {
+    "width": 13,
+    "pixels": "ffffffff3c19221919deffffffffffffff3c19221919deffffffffffffff3c19221919deffffffffffffff3c19221919deffffffffffffff3c191b1919deffffffffffffff3c19191919deffffffffffffffc4c4c4c4c4feffffffffffffffffffffffffffffffff4142d9ffffffffffffffffffff1919d9ffffffffffffffffffff191974747474747474deffffff1c1919191919191919deffffff262120202020201919deffffff282828282828261919deffffff282828282828261919deffffff282828282828261919deffffff282828282828261919deffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "ffe21c2a4dffffffe21c2a4dffffffe21c264dffffffe36d6d6dffffbfffffffffffff4ff9f9f9f9ffff202b2b2b4dffff2f2e2e294dffff373737294dffff353535284ddede"
+   },
+   {
+    "width": 8,
+    "pixels": "e8ffa01d227dffffe8ffa01d227dffffe8ffa01d227dffffe8ffa3777789ffffbfc7ffffffffffff1b9dffffffffffff1f333333337dffff332d2d2d217dffff37373737217dffff35353535217dfffc"
+   },
+   {
+    "width": 9,
+    "pixels": "ffff94191519c4ffffffff94191519c4ffffffff94191519c4ffffffff94191919c4ffffffffa8999999ccffffd4ffffffffffffffff1ae0ffffffffffffff198c8c8c8c8cc5ffff191919191919c4ffff131313131519c4ffff121212121519c4ffffffffffffa219c4ffff"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb1191519a7ffffffffb1191519a7ffffffffb1191519a7ffffffffb1191919a7ffffffffbe999999b6ffffd4f3ffffffffffffff19c4ffffffffffffff198c8c8c8c8cafffff171919191919a7ffff121313131419a7ffff121212121419a7ffff12121212bd19a7ffff"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb4191519a4ffffffffb4191519a4ffffffffb4191519a4ffffffffb4191919a4ffffffffc0999999b4ffffd4f1ffffffffffffff19c1ffffffffffffff198c8c8c8c8cacffff3e1919191919a4ffff837a7a030719a4ffff868686000719a4ffff868686000719a4ffff"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb4199b19a5ffffffffb4199b19a5ffffffffb4199b19a5ffffffffb4191919a5ffffffffbf999999b4ffffd4f2ffffffffffffff19c2ffffffffffffff198c8c8c8c8cadffff151919191919a5ffff070808080b19a5ffff060606060b19a5ffff060606060b19a5ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffff7018161ee6ffffccffff7018161ee6ffffccffff7018161ee6ffffccffff7019191ee6ffffccffff9e999999edffffcad4ffffffffffffffff193bffffffffffffffff173a8c8c8c8c8ce8ffff1519191919191ee6ffff1212131313161ee6ffff1212121212161ee6ffffffffffff12161ee6ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "e7ffff52495f3bfffffce7ffff52495f3bfffffce7ffff52495f3bfffffce7ffff5219193bfffffce7ffff99999999fffffccfd4fffffffffffffffc1959fffffffffffffffc14588c8c8c8c8cfffffc0d19191919193bfffffc0608080808133bfffffc0606060606133bfffffc0606060606133bfffffc"
+   },
+   {
+    "width": 10,
+    "pixels": "fffff52e171860ffffdbfffff52e171860ffffdbfffff52e171860ffffdbfffff52e181860ffffdbfffff882828286ffffdbe9ebffffffffffffffdb1a7dffffffffffffffdb1f7da3a3a3a3a5ffffdb58191919191960ffffdb866f6f05051560ffffdb86868600001560ffffdb86868600001560ffffdb"
+   },
+   {
+    "width": 7,
+    "pixels": "e8b41f4871e8dae8b41f4871e8dae8b4191d71e8dae8d9bdbdbee8da61e8e8e8e8e8da6082828287e8da3838383871e8da7676763d71e8da7676763d71e8da"
+   },
+   {
+    "width": 8,
+    "pixels": "e8e8533c1aa8e8c8e8e8533c1aa8e8c8e8e8533c1aa8e8c8e8e8532020a8e8c8e8e8d9d9d9e8e8c844d1e8e8e8e8e8c81f89898989ade8c8352c2c2a1aa8e8c8767676611aa8e8c8767676611aa8e8c8"
+   }
+  ],
+  "5": [
+   {
+    "width": 7,
+    "pixels": "c9c9c9c9c9c9c9eeffffffffffffeeff7b7b7b7b7beeff644f4f4f20cbe7fffffff3341bbff3f3f3fff51f25252534f5ffa6a6a6a6a6ffffeefffffffff3769f9f9f9f9f9f2c"
+   },
+   {
+    "width": 7,
+    "pixels": "c9c9c9c9c9c9c9fffffffffffffdffff7b7b7b7b7bffff514f4f4f1ccbffffffffcd281ee1f3f3f3ffef1c25252554fffda6a6a6a6a6fffdffffffffffce769f9f9f9f9f9f1a"
+   },
+   {
+    "width": 13,
+    "pixels": "d4d4d4d4d4d4d4d4d4d4d4d4d4ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdf656565656565656565ffffffdf191919191919191919ffffffdf3e3b3b3b3b3b3b1919ffffffffffffffffffffdb1919cbcbffffffffffffffffdb1d191936fdffffffffffffffffdada1935ebfbfbfbfbfbfbffffffff19192b2b2b2b2b2b40ffffffff19191919191919193affffffff747474747474747474ffffffffffffffffffffffffffffffffffffffffffffffffffffffdc9191ffffffffffffffffffffdb1919c4c4c4c4c4c4c4c4c4c4c11919"
+   },
+   {
+    "width": 7,
+    "pixels": "bbc9c9c9c9c9c9beffffffffffffbeff9a7b7b7b7bbeff964f4f4f45bbcdffffffff5d1c8ef3f3f3fff52125252525c5ffa6a6a6a6a6d3ffbeffffffffff769f9f9f9f9f9f5d"
+   },
+   {
+    "width": 8,
+    "pixels": "bbc9c9c9c9c9c98ebeffffffffffff8ebeff9a7b7b7b7b7abeff964f4f4f4527bbcdffffffff5d281c8ef3f3f3fff58e2125252525c5ff8ea6a6a6a6a6d3ff8ebeffffffffff76759f9f9f9f9f9f5d26"
+   },
+   {
+    "width": 7,
+    "pixels": "f4f4f4f4f4f4edfffffffffffffcffdd6060606060ffdd5e5e5e5e1cc5ffffffffc42c4cf6f6f6f6fff01b28282867fffc9797979798fffcffffffffffc58dc0c0c0c0c0bb1b"
+   },
+   {
+    "width": 8,
+    "pixels": "c9f4f4f4f4f4f4bbc9ffffffffffffbbc9ff9c6060606060c9ff9c5e5e5e5b24bec7ffffffff812c1c90f6f6f6fffbbb2128282828abffbb9797979797b4ffbbc9ffffffffff958dbcc0c0c0c0c08123"
+   },
+   {
+    "width": 7,
+    "pixels": "dddddddddddddddddddddddddddddddd504d4d4d4ddddd5453535339b4dddddddddd3e26cdddddddddcf1936363636cddd6a6a6a6a6acedddddddddddddd9ececececececd3e"
+   },
+   {
+    "width": 8,
+    "pixels": "a6ffffffffffffffa6ffffffffffffffa6ffd14646464646a6ffd26d6d6d6d19a6bfffffffffd4311c61f9f9f9f9ffff232a2b2b2b5fffff898989898989ffffa6ffffffffffe0a4a6dededededecf19"
+   },
+   {
+    "width": 8,
+    "pixels": "ffffffffffffffb2ffffffffffffffb2ffff6b4646464646ffff756d6d6d5f26bfe5ffffffff6d3119c8f9f9f9ffffb21c2b2b2b2bc6ffb28989898989c7ffb2ffffffffffffa69fdededededede6d1f"
+   },
+   {
+    "width": 8,
+    "pixels": "b0f4f4f4f4f4f4d3b0ffffffffffffd3b0ffb66060606060b0ffb65e5e5e5e21b0c6ffffffff9b2c1c76f6f6f6f9ffd3222828282891ffd39597979797a1ffd3b0ffffffffffa28db0c0c0c0c0c09b20"
+   },
+   {
+    "width": 8,
+    "pixels": "cfffffffffffffffcffffff5f5f5f5f5cfffbe2828282828cfffbe7f7f7f7f1ab8b9ffffffffe0361b80fdfdfdfdffff222f2f2f2f5bffff777777777777ffffcffffffffffff9c0cfffffffffffe01b"
+   },
+   {
+    "width": 8,
+    "pixels": "ffffffffffffffd3fffff5f5f5f5f5d3ffff602828282828ffff7f7f7f7f7821b8f1ffffffff853619dcfdfdfdffffd3192f2f2f2fb9ffd37777777777baffd3ffffffffffffc0bfffffffffffff851a"
+   },
+   {
+    "width": 7,
+    "pixels": "eeffffffffffffeefff6f6f6f6f6eeff6429292929eeffa3a3a3a32c79c0fffffff3791da3a3a3a3feff2929292935f5ffe7f6f6f6f6fff2eefffffffff333"
+   },
+   {
+    "width": 7,
+    "pixels": "fffffffffffffdfffff6f6f6f6efffff3d29292929ffffa3a3a3a31b79e5ffffffce791ea3a3a3a3fffd2929292954fffdf6f6f6f6f6ffecffffffffffcd25"
+   },
+   {
+    "width": 10,
+    "pixels": "ffffffffffffffffffdbffffffffffffffffffdbfffffb94949494949494fffff52e191919191919fffffd99999999994b14d4d5ffffffffffff4b19197dffffffffffffe0d11b7b8c8c8c8c8fffffdb19191919191960ffffdba1a1a1a1a1a1a3ffffdbffffffffffffffffcdcaffffffffffffffff4b19"
+   },
+   {
+    "width": 7,
+    "pixels": "cdffffffffffeacdffa5a4a4a4a4cdff6938383820cae4ffffffca211daeeeeeeeffe1202222224bffeababcbcbcbcffeacdffffffffca52"
+   },
+   {
+    "width": 8,
+    "pixels": "fefffffffffffff4feffffffffffffeffeff8a3636363636feff8f727272721cc3d8ffffffffa92c19b3ffffffffffed1d3838383893fff4707070707097fff4feffffffffffd5c5f7ffffffffffa919"
+   },
+   {
+    "width": 8,
+    "pixels": "beffffffffffff8ebefffaf6f6f6f68ebeff962929292928beffada3a3a35d277993ffffffff7979238ea3a3a3d1ff8e2929292929c5ff8ebef6f6f6f6fff28ebeffffffffff5d25"
+   },
+   {
+    "width": 7,
+    "pixels": "beffffffffffffbefffaf6f6f6f6beff9629292929beffada3a3a35d7993ffffffff79238ea3a3a3d1ff2929292929c5ffbef6f6f6f6fff2beffffffffff5d"
+   },
+   {
+    "width": 7,
+    "pixels": "ddddddddddddddfffffffffffffcffdf7777777777ffdd474747471ddbffffffffc4194cfffffffffee32e3e3e3e67fffc8080808082fffcffffffffffd1a4d5d5d5d5d5c11b"
+   },
+   {
+    "width": 7,
+    "pixels": "edf4f4f4f4f4f4fcfffffffffffffcff6760606060fcff675e5e5e44c5e6ffffffff4c1ac4f6f6f6fffa1e2828282cddff9797979797e4fffcffffffffff8dc0c0c0c0c0c04c"
+   },
+   {
+    "width": 7,
+    "pixels": "fffffffffffffffffffffffffffffff14b4b4b4b4bfff16a6a6a6a26c0ffffffffed333ff3f8f8f8fffe192a2a2a42ffff8c8c8c8c8cfffffffffffffff69fd8d8d8d8d8d827"
+   },
+   {
+    "width": 8,
+    "pixels": "bbddddddddddddc7bbffffffffffffc9bbffad7777777777bbffac4747474722bbddffffffff90191980ffffffffe7c9243e3e3e3e9cffc98080808080a0ffc9bbffffffffffaaa4bbd5d5d5d5d5901f"
+   },
+   {
+    "width": 8,
+    "pixels": "c6ffffffffffffeac6ffffffffffffeac6ffaf4b4b4b4b4bc6ffaf6a6a6a6a1dbdc1ffffffffab301c84f8f8f8faffe8222a2a2a2a88ffea8c8c8c8c8c96ffeac6ffffffffffba9fc2d8d8d8d8d8ab1d"
+   },
+   {
+    "width": 8,
+    "pixels": "ffffffffffffffadffffffffffffffadffff403131313131ffff777777775a26bfffffffffff5f3033f2fffffffffead1933333333dbffad7575757575dcffadffffffffffffc0adffffffffffff5f1a"
+   },
+   {
+    "width": 8,
+    "pixels": "7474747474747474fefffffffffffff4feffffffffffffeffeff8a3636363636feff8f727272721cc3d8ffffffffa92c19b3ffffffffffed1d3838383893fff4707070707097fff4feffffffffffd5c5f7ffffffffffa919"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffffffffffffffffffffffffffffba949494949494ffffb1191919191919ffffbe999999999919d4f3ffffffffffce1919c4ffffffffffffe0198c8c8c8c8cafffff191919191919a7ffffa1a1a1a1a1a1bcfffffffffffffffffff4cdffffffffffffffce19"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffffffffffffffffffccffffffffffffffffffccffffaeababababababccffff70191919191919ccffff8d828282828019cbe9ffffffffffff8d191a3bffffffffffffcbcb153ba3a3a3a3a3f2ffff1919191919191ee6ffff8a8a8a8a8a8a8ae9ffffccffffffffffffffe4e2ccffffffffffffff8d19"
+   },
+   {
+    "width": 8,
+    "pixels": "ace8e8e8e8e8e8e8ace8e8e8e8e8e8e8ace8c67777777777ace8c52420202019ace8e8d9d9d9d83d4460e8e8e8e8e8983b6089898989e8e8191919191934e7e8acc9c9c9c9c9e8e8ace8e8e8e8e8e856"
+   }
+  ],
+  "6": [
+   {
+    "width": 7,
+    "pixels": "1cbdc9c9c9c9c9a2cffffffffffff2ff7b7b7b7b7bf2ff624f4f4f1cf2ffffffffee32f2fff3f3f3fff5f2ff5f2536fafff2ffa6a6a6ffff76c4ffffffef761c9f9f9f9f9f28"
+   },
+   {
+    "width": 10,
+    "pixels": "195bfffffffffffffffad2d9fffffffffffffffae9ffff94949494949494e9ffff50191919191919e9ffff99999999996d18e9ffffffffffffff6d19e9ffffffffffffffe1dee9ffff8c8c8c8cfffffae9ffff5019193efffffae9ffffa1a1a1a1fffffacbcdffffffffffffcdcc195bffffffffffff6d19"
+   },
+   {
+    "width": 7,
+    "pixels": "20a5c9c9c9c9c9a2b7ffffffffffd3ff8a7b7b7b7bd3ff7f4f4f4f35d3ffffffffff46d3fff4f3f3fff5d3ff7f2527dbffd3ffa9a6a6e7ff76a7ffffffff7620979f9f9f9f46"
+   },
+   {
+    "width": 13,
+    "pixels": "1935d4d4d4d4d4d4d4d4d4d4d41935fdffffffffffffffffffffa1a1ffffffffffffffffffffffffffffffffffffffffffffffffffffffdf656565656565656565ffffffdf191919191919191919ffffffdf3e3b3b3b3b3b3b1919ffffffffffffffffffffdb1919ffffffffffffffffffffdb1d19ffffffffffffffffffffffdadafffffffffbfbfbfbfbffffffffffffffdf352b2b2b40ffffffffffffffdf191919193affffffffffffffdf7474747474ffffffffffffffffffffffffffffffffff9191ffffffffffffffffdc91911935fdffffffffffffffdb19191935c4c4c4c4c4c4c4c4c11919"
+   },
+   {
+    "width": 10,
+    "pixels": "193bffffffffffffffffcad9ffffffffffffffffccffff9a949494949494ccffff70191919191919ccffff9e999999998d19ccffffffffffffff8d19ccffffffffffffffe2e0ccffff938c8c8ce9ffffccffff7019191ee6ffffccffffa6a1a1a1f2ffffcacdffffffffffffcdcd193bffffffffffff8d19"
+   },
+   {
+    "width": 7,
+    "pixels": "228ec9c9c9c9c9a2a7ffffffffffbeff9a7b7b7b7bbeff964f4f4f45beffffffffff5dbefff7f3f3fff5beff962525c5ffbeffafa6a6d3ff7692ffffffff76228e9f9f9f9f5d"
+   },
+   {
+    "width": 8,
+    "pixels": "1987fffffffffff1c9e6fffffffffff1caffae4646464646caffaf6d6d6d6d1dcaffffffffffb031cafffff9f9fbffeccaffae2b2b84fff1caffb1898994fff1a4a9ffffffffc1a41e87dedededeb01c"
+   },
+   {
+    "width": 8,
+    "pixels": "228ec9c9c9c9c98ea2a7ffffffffff8ebeff9a7b7b7b7b7abeff964f4f4f4527beffffffffff5d28befff7f3f3fff58ebeff962525c5ff8ebeffafa6a6d3ff8e7692ffffffff7675228e9f9f9f9f5d26"
+   },
+   {
+    "width": 9,
+    "pixels": "19c2ffffffffffffffd9f6ffffffffffffffffffbc949494949494ffffb4191919191919ffffbf999999999919ffffffffffffffd019ffffffffffffffffe0ffffb88c8c8cadffffffffb4191919a5ffffffffc5a1a1a1baffffcdebfffffffffff6cd19c2ffffffffffd019"
+   },
+   {
+    "width": 7,
+    "pixels": "25b4ffffffffffe0fff6f6f6f6f6e2ff6f29292929e2ffa4a3a3a337e2fffffffffe79e2ffa4a3a3f4ffe2ff6f2930eaffe0fff6f6f6fff225b4fffffffe38"
+   },
+   {
+    "width": 7,
+    "pixels": "49f4f4f4f4f4eec3fffffffffffeffdf6060606060ffdf5e5e5e5e1bffffffffffc62cfffff6f6f6fff2ffdf2d2865fffeffe6979798fffe8dffffffffc78d49c0c0c0c0bc1b"
+   },
+   {
+    "width": 7,
+    "pixels": "2abfc6c6c6c6c6a6c6c6c6c6c6c6c6c64847474747c6c64c4c4c4c30c6c6c6c6c6c633c6c6c6c6c6c6b9c6c6363232bec6c6c6616161bfc68ec6c6c6c6c68e2ab5b9b9b9b733"
+   },
+   {
+    "width": 7,
+    "pixels": "1da8a8a8a8a8a886c9fffffffff4eeff8f8f8f8f8feeff574444441eeeffffffffcd24eefff0f0f0ffe9eeff54234ffff4eeffb2b2b2fff464c7ffffffcd641d85858585851b"
+   },
+   {
+    "width": 7,
+    "pixels": "63e8e8e8e8e8e8e8e3acacacacace8cf1e19191923e8e8bdbdbdb619e8e8e8e8e8c88de8d2828282e8e8e8cf2f2c53e8e8e0e8e6e6e6e8e044e8e8e8e8c127"
+   },
+   {
+    "width": 7,
+    "pixels": "1da8a8a8a8a8a886c9fffffffff4eeff8f8f8f8f8feeff574444441eeeffffffffcd24eefff0f0f0ffe9eeff54234ffff4eeffb2b2b2fff464c7ffffffcd64"
+   },
+   {
+    "width": 8,
+    "pixels": "1eaddddddddddd9eadc4ffffffffff9ee4ff897777777777e4ff7f4747474426e4ffffffffff6419e4ffffffffffe39ee4ff7f3e3ec7ff9ee4ff8e8080c8ff9ea4bfffffffffa4961eadd5d5d5d56420"
+   },
+   {
+    "width": 8,
+    "pixels": "1f76ddddddddddd0a6aeffffffffffd3b0ffb77777777777b0ffb64747474721b0ffffffffff9b19b0ffffffffffebd3b0ffb63e3e91ffd3b0ffb7808097ffd39fa6ffffffffb2a42076d5d5d5d59b1f"
+   },
+   {
+    "width": 8,
+    "pixels": "31a9fffffffffffeeefffffffffffff3f4ff933131313131f4ff98777777771bf4ffffffffffb330f4fffffffffffff2f4ff9333338afffef4ff98757590fffec0d0ffffffffd6c01aa9ffffffffb319"
+   },
+   {
+    "width": 10,
+    "pixels": "197dffffffffffffffdbd9daffffffffffffffdbfffffb94949494949494fffff52e191919191919fffffd99999999994b19ffffffffffffffff4b19ffffffffffffffffe0d1fffff88c8c8c8fffffdbfffff52e191960ffffdbffffffa1a1a1a3ffffdbcdcdffffffffffffcdca197dffffffffffff4b19"
+   },
+   {
+    "width": 10,
+    "pixels": "193bffffffffffffffff9393ffffffffffffffffccffffdadadadadadadaccffff70191919191919ccffff70535353535219ccffffffffffffff8d19ccffffffffffffffa69bccffffd2d2d2d2ffffffccffff7019191ee6ffffccffff745b5b5be6ffffccffffffffffffffffff414cffffffffffff8d41233bcbcbcbcbcbcb8d19"
+   },
+   {
+    "width": 10,
+    "pixels": "1980ffffffffffffffd8939dffffffffffffffd8ffffffdadadadadadacefffff22b191919191919fffff253535353533c36ffffffffffffffff4819ffffffffffffffff9b9bffffffd2d2d2d2ffffd8fffff22b191963ffffd8fffff25b5b5b67ffffd8ffffffffffffffffffd84180ffffffffffff51411a80cbcbcbcbcbcb4813"
+   },
+   {
+    "width": 8,
+    "pixels": "19b3e8e8e8e8e8dfa9cae8e8e8e8e8e8e8e8837777777777e8e873202020201de8e8dbd9d9d9a01be8e8e8e8e8e8b198e8e88e898994e8e8e8e873191987e8e8e8e8cbc9c9cde8e855b3e8e8e8e8a055"
+   },
+   {
+    "width": 8,
+    "pixels": "2de0e8e8e8e8e8d5bde8e8e8e8e8e8d5e8e8676767676767e8e8482929292933e8e8e2e2e2e28724e8e8e8e8e8e8a29be8e88b8b8bace8d5e8e8481919a5e8d5e8e8c1c1c1d4e8d563e1e8e8e8e889632dadadadadad8727"
+   }
+  ],
+  "7": [
+   {
+    "width": 7,
+    "pixels": "c5c9c9c9c9c946dcffffffffffa27b7b7b7b7bdcff2727272719dbff3838383419dbff3838383419dbff3737373319dbff3737373319dbff3737373319dbff35353531199f9f"
+   },
+   {
+    "width": 7,
+    "pixels": "e8e8e8e8e8a563acacacacace8da2828282871e8da9393934771e8da9393934771e8da7676763c71e8da7676763c71e8da7676763c71e8da7676763c71e8da"
+   },
+   {
+    "width": 7,
+    "pixels": "e8e8e8e8e8c163acacacacace8e82828282853e8e89393935953e8e89393935953e8e87676764a53e8e87676764a53e8e87676764a53e8e87676764a53e8e8"
+   },
+   {
+    "width": 7,
+    "pixels": "c9c9c9c9c9c928fbfffffffff7a27b7b7b7b7bfaff2727272733faff3838383033faff3838383033faff3737372f33faff3737372f33faff3737372f33faff3535352e339f9f"
+   },
+   {
+    "width": 8,
+    "pixels": "bdc9c9c9c9c95d22c5ffffffffffa28e7b7b7b7b7bc6ff8e272727271bc6ff8e383838371bc6ff8e383838371bc6ff8e373737361bc6ff8e373737361bc6ff8e373737361bc6ff8c353535341b9f9f87"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffd119ffffffffffffffffd9949494949494b1ffff191919191919a5ffff767676a69119a5ffff868686be9119a5ffff000000000719a5ffff000000000719a5ffff000000000719a5ffff060606060b19a5ffff060606060b19a5ffff060606060b19a5ffff"
+   },
+   {
+    "width": 6,
+    "pixels": "ffffffffff76dadadadae3ff1c1c1c1c9fff3a3a3a249fff3a3a3a249fff3a3a3a249fff3a3a3a249fff3a3a3a249fff"
+   },
+   {
+    "width": 7,
+    "pixels": "c6c6c6c6c69219c6c6c6c6c6b7a64747474762c6c32b2b2b2462c6c33a3a3a2462c6c33333332262c6c33333332262c6c33333332262c6c33333332262c6c33333332262b9b6"
+   },
+   {
+    "width": 10,
+    "pixels": "d4ffffffffffffff8d19d4ffffffffffffffdad994949494949494ebffff1919191919191ee6ffff0c0c0c0c0c121ee6ffff0909090909121ee6ffff0000000909121ee6ffff1212121210151ee6ffff1212121210151ee6ffff1212121212161ee6ffff1212121212161ee6ffffffffffff12161ee6ffff"
+   },
+   {
+    "width": 13,
+    "pixels": "ffffffffffffffffffffcb1919ffffffffffffffffffffcb1919fffffffffffffffffffffdd6d6ffffffffffffffffffffffffff2f2f2f2f2f2f2f2f4affffffff19191919191919194affffffff25252525252523194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff28282828282822194affffffff"
+   },
+   {
+    "width": 7,
+    "pixels": "f4f4f4f4f4c61affffffffffe6c36060606065fffe2a2a2a2765fffe3838382865fffe3838382865fffe3737372865fffe3737372865fffe3737372865fffe3535352765c0c0"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffffffffffffd119ffffffffffffffffd9949494949494b0ffff191919191919a4ffffd8d8d8040719a4fffff9f9f9000719a4fffff9f9f9000719a4fffff9f9f9000719a4fffff9f9f9000719a4ffff868686000719a4ffff868686000719a4ffff868686000719a4ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "d5ffffffffffffff8d19d5ffffffffffffffdad994949494949494ebffff1919191919191ee6ffff76767676a6611ee6ffff86868686be611ee6ffff00000000000e1ee6ffff00000000000e1ee6ffff00000000000e1ee6ffff0606060606111ee6ffff0606060606111ee6ffff0606060606111ee6ffff"
+   },
+   {
+    "width": 7,
+    "pixels": "ddddddddddc51bffffffffffd8ad7777777778fffe2626262665fffe3838382865fffe3838382865fffe3737372865fffe3737372865fffe3737372865fffe3535352765d5d5"
+   },
+   {
+    "width": 8,
+    "pixels": "b0ffffffffffc819b0fffffffffffcdd4b4b4b4b4b6affff2b2b2b2b266affff38383838266affff38383838266affff37373737266affff37373737266affff37373737266affff35353535256ad8d8"
+   }
+  ],
+  "8": [
+   {
+    "width": 13,
+    "pixels": "1945f7ffffffffffffffcb19191945ffffffffffffffffcb1919d6d6fffffffffffffffffdd6d6ffffffffffffffffffffffffffffffffcf342f2f2f4affffffffffffffcf191919194affffffffffffffd27070707074fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7c8c8c8c8c9ffffffffffffffcf191919194affffffffffffffcf191919194affffffffffffffe3aaaaaaaaabffffffffffffffffffffffffffffffffff5c5effffffffffffffffcc5c5c1945ffffffffffffffffcb1919"
+   },
+   {
+    "width": 7,
+    "pixels": "1cbdc9c9c9c928a2cffffffff7a2f2ff7b7b7bfafff2ff624f4ffafff2fffffffffffff2fff3f3f3fffff2ff5f2536fafff2ffa6a6a6ffff76c4ffffffef761c9f9f9f9f9f28"
+   },
+   {
+    "width": 7,
+    "pixels": "20a5c9c9c9c946a2b7ffffffffa2d3ff8a7b7bdcffd3ff7f4f4fdbffd3ffffffffffffd3fff4f3f3ffffd3ff7f2527dbffd3ffa9a6a6e7ff76a7ffffffff7620979f9f9f9f46"
+   },
+   {
+    "width": 6,
+    "pixels": "3cfcffffff76ffffdadae3ffffde1e1ea0ffffffd1d1dbffffffffffffffffde5353a0ffffe18b8ba4ff83fcffffff89"
+   },
+   {
+    "width": 10,
+    "pixels": "193bffffffffffff8d19cad9ffffffffffffdad9ccffff9a949494ebffffccffff7019191ee6ffffccffff9e999999eeffffccffffffffffffffffffccffffffffffffffffffccffff938c8c8ce9ffffccffff7019191ee6ffffccffffa6a1a1a1f2ffffcacdffffffffffffcdcd193bffffffffffff8d19"
+   },
+   {
+    "width": 10,
+    "pixels": "197fffffffffffff4919939cffffffffffff9393ffffffdadadadaffffd9fffff32c191962ffffd9fffff353535362ffffd9ffffffffffffffffffd9ffffffffffffffffffd9ffffffd2d2d2d2ffffd9fffff32c191962ffffd9fffff35b5b5b67ffffd9ffffffffffffffffffd9417fffffffffffff5141197fcbcbcbcbcbcb4924"
+   },
+   {
+    "width": 10,
+    "pixels": "197dffffffffffff4b19d9daffffffffffffd9cefffffb94949497ffffdbfffff52e191960ffffdbfffffd9999999bffffdbffffffffffffffffffdbffffffffffffffffffdbfffff88c8c8c8fffffdbfffff52e191960ffffdbffffffa1a1a1a3ffffdbcdcdffffffffffffcdca197dffffffffffff4b19"
+   },
+   {
+    "width": 7,
+    "pixels": "64c6c6c6c69219a7c6c6c6c6b7a6c690474762c6c3c6904c4c62c6c3c6c6c6c6c6c6c3c6c6c6c6c6c6c3c690323262c6c3c69161616cc6c38ec6c6c6c6a48e64b9b9b9b9921b"
+   },
+   {
+    "width": 7,
+    "pixels": "1ac4f4f4f4f44cc3e5ffffffffc3fcff676060ddfffcff675e5eddfffcfffffffffffffcfff6f6f6fffffcff67282cddfffcff989797e4ff8dc5ffffffff8d1bbbc0c0c0c04c"
+   },
+   {
+    "width": 7,
+    "pixels": "228ec9c9c9c95da2a7ffffffffa2beff9a7b7bc6ffbeff964f4fc5ffbeffffffffffffbefff7f3f3ffffbeff962525c5ffbeffafa6a6d3ff7692ffffffff76228e9f9f9f9f5d"
+   },
+   {
+    "width": 8,
+    "pixels": "228ec9c9c9c95d22a2a7ffffffffa28ebeff9a7b7bc6ff8ebeff964f4fc5ff8ebeffffffffffff8ebefff7f3f3ffff8ebeff962525c5ff8ebeffafa6a6d3ff8e7692ffffffff7675228e9f9f9f9f5d26"
+   },
+   {
+    "width": 9,
+    "pixels": "19c2ffffffffffd019d9f6ffffffffffffd9ffffbc949494b1ffffffffb4191919a5ffffffffbf999999b4ffffffffffffffffffffffffffffffffffffffffffffb88c8c8cadffffffffb4191919a5ffffffffc5a1a1a1baffffcdebfffffffffff6cd19c2ffffffffffd019"
+   },
+   {
+    "width": 9,
+    "pixels": "19c4ffffffffffce1993c8ffffffffffd193ffffeddadadae8ffffffffb1191919a7ffffffffb1535353a7ffffffffffffffffffffffffffffffffffffffffffffe6d2d2d2e0ffffffffb1191919a7ffffffffb25b5b5ba8ffffffffffffffffffffff41c4ffffffffffce4119c4cbcbcbcbcbca19"
+   },
+   {
+    "width": 13,
+    "pixels": "1945ffffffffffffffffcb1919585affffffffffffffffcc5858ffffffffffffffffffffffffffffffffe6aeaeaeaeafffffffffffffffcf191919194affffffffffffffcf191919194afffffffffffffff4c4c4c4c4c5ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd27474747478ffffffffffffffcf191919194affffffffffffffcf302b2b2b4afffffffffffffffffbfbfbfbfbffffffffdadaffffffffffffffffffdada1945ffffffffffffffffcb19191945f9ffffffffffffffcb1919"
+   },
+   {
+    "width": 7,
+    "pixels": "68e8e8e8e8a563e8ccacacace8dae8b4191971e8dae8d9bdbdbee8dae8e8e8e8e8e8dae8b5828287e8dae8b42c2c71e8dae0e8e6e6e6e8d461e8e8e8e8a527"
+   },
+   {
+    "width": 8,
+    "pixels": "1f80e8e8e8e8d01ea9aae8e8e8e8e3a9cae8a8777777e8e8cae8a7202054e8e8cae8e8d9d9d9e8e8cae8e8e8e8e8e8e8cae8ac898989e8e8cae8a7191954e8e8cae8dcc9c9c9e8e85580e8e8e8e8d055"
+   }
+  ],
+  "9": [
+   {
+    "width": 7,
+    "pixels": "1ac5c9c9c9c819a2dfffffffe7a2ffff7b7b7bffffffff584f54ffffcbf7ffffffffff19d5f3f3f3ffff1e25252545ffff3432322d45ffff3737372d45ffff3535352c459f9f"
+   },
+   {
+    "width": 7,
+    "pixels": "20a5c9c9c9c946a2b7ffffffffa2d3ff8a7b7bdcffd3ff7f4f4fdbffc6d8ffffffffff1ca5f3f3f3ffff2325252527dbff3732323119dbff3737373319dbff35353531199f9f"
+   },
+   {
+    "width": 7,
+    "pixels": "1ac6f4f4f4f449c3e6ffffffffc3feff656060dffffeff655e5edfffc5e8ffffffffff1ac6f6f6f6ffff1e2828282ddfff3430302f1adfff373737311adfff353535301abfc0"
+   },
+   {
+    "width": 7,
+    "pixels": "49f4f4f4f4c61ac3ffffffffe6c3ffdf606065fffeffdf5e5e65fffec5fffffffffffe49f6f6f6f6fffe1a28282865fffe3030302865fffe3737372865fffe3535352765c0c0"
+   },
+   {
+    "width": 10,
+    "pixels": "193bffffffffffff8d19cad9ffffffffffffdad9ccffff9a949494ebffffccffff7019191ee6ffffccffff9e999999eeffffcad4ffffffffffffffff193bffffffffffffffff113b8c8c8c8c8ce9ffff0b18191919191ee6ffff0607080808111ee6ffff0606060606111ee6ffff0606060606111ee6ffff"
+   },
+   {
+    "width": 8,
+    "pixels": "1fdcffffffff5819e3ffffffffffe39cffff5a4646daff9cffff6d6d6ddbff9cbff5ffffffffff9c19dcf9f9f9ffff9c1b2b2b2b2ddaff9c312e2e2e19daff9c3737373119daff9c3535352f19d5de9c"
+   },
+   {
+    "width": 7,
+    "pixels": "1ce1f4f4f4e92dc3fbffffffffc3ffff616060fcffffff605e5efcffc5fdffffffffff1ce1f6f6f6ffff1b28282837fcff3230302e35fcff3737372e35fcff3535352c35c0c0"
+   },
+   {
+    "width": 7,
+    "pixels": "2aebffffffff48e3ffffffffffe3ffff514646e9ffffff6d6d6deaffbfffffffffffff25e8f9f9f9ffff192b2b2b31e9ff302e2e2e23e9ff3737372f23e9ff3535352d23dede"
+   },
+   {
+    "width": 8,
+    "pixels": "228ec9c9c9c95d22a2a7ffffffffa28ebeff9a7b7bc6ff8ebeff964f4fc5ff8ebbcdffffffffff8e1c8ef3f3f3ffff8e2625252525c5ff8e373232321bc5ff8e373737361bc5ff8c353535341b9f9f87"
+   },
+   {
+    "width": 8,
+    "pixels": "3ee3ffffffff7d3efffff5f5f5ffffccffff582828c1ffccffff7f7f7fc1ffccb8f8ffffffffffcc1de3fdfdfdffffcc192f2f2f2fc1ffcc2e2d2d2d19c1ffcc3737373219c1ffcc3535353119c1ffcc"
+   },
+   {
+    "width": 7,
+    "pixels": "25a5ffffffff46d3fbf7f6f6fff2d3ff7f2929dbffd3ffa6a3a3e6ff79a7ffffffffff2199a3a3a3e6ff2a22222219dbff3737373319dbff3535353119dbff"
+   },
+   {
+    "width": 7,
+    "pixels": "25d5ffffffdc27f0fff6f6f6fff2ffff4d2945ffffffffa3a3a3ffff79d6ffffffffff1aa3a3a3a3ffff2522222245ffff3737372d45ffff3535352c45ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "193bffffffffffff8d199393ffffffffffff9f93ccffffdadadadaffffffccffff7019191ee6ffffccffff70535353e6ffffccffffffffffffffffff4950ffffffffffffffff563bd2d2d2d2d2ffffff7719191919191ee6ffff845d5a0a0a0e1ee6ffff86868600000e1ee6ffff86868600000e1ee6ffffbebebe00000e1ecacbcb"
+   },
+   {
+    "width": 7,
+    "pixels": "20a2a8a8a8a82086b0ffffffe786d5ff918f8ffdffd5ff6e4444fcffcbe1ffffffffff1caff0f0f0ffff2323232337fcff3733332f35fcff3737372f35fcff3535352e358585"
+   },
+   {
+    "width": 8,
+    "pixels": "2eadffffffffb02eeffffffffffffff0f7ff9036368dfffaf7ff94727292fffac3d5fffffffffffa19adfffffffffffa1e383838388dfffa312c2c2c208dfffa37373737208dfffa353535351f8dfff5"
+   },
+   {
+    "width": 9,
+    "pixels": "19c2ffffffffffd019d9f6ffffffffffffd9ffffbc949494b1ffffffffb4191919a5ffffffffbf999999b4ffffd4f2ffffffffffffff19c2ffffffffffffff198c8c8c8c8cadffff151919191919a5ffff070808080b19a5ffff060606060b19a5ffff060606060b19a5ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "197fffffffffffff4919d9daffffffffffffd9cefffff894949497ffffd9fffff32c191962ffffd9fffffa9999999cffffd9d4d5ffffffffffffffd9197fffffffffffffffd9197d8c8c8c8c90ffffd915191919191962ffffd912131313131862ffffd912121212121862ffffd91212ffffff3962ffffd9"
+   },
+   {
+    "width": 7,
+    "pixels": "64c6c6c6c69219a7c6c6c6c6b7a6c690474762c6c3c6904c4c62c6c3a2c6c6c6c6c6c364c6c6c6c6c6c33232323262c6c32a2a2a2262c6c33333332262c6c33333332262b9b6"
+   },
+   {
+    "width": 7,
+    "pixels": "20a2a8a8a8a82086b0ffffffe786d5ff918f8ffdffd5ff6e4444fcffcbe1ffffffffff1caff0f0f0ffff2323232337fcff3733332f35fcff3737372f35fcff"
+   },
+   {
+    "width": 7,
+    "pixels": "1bc5dddddddd49add8ffffffffadfeff787777e1fffeff654747dfffdbf9ffffffffff19c6ffffffffff1d3e3e3e3edfff312d2d2d1adfff373737311adfff353535301ad3d5"
+   },
+   {
+    "width": 8,
+    "pixels": "197cffffffffb419bddffffffffff0ddbeffb74b4b7ffff2beffb76a6a83fff2bcc1fffffffffff21c7cf8f8f8fafff2262a2a2a2a7ffff2372f2f2f237ffff237373737237ffff235353535227fd8d8"
+   },
+   {
+    "width": 8,
+    "pixels": "19aeffffffff8119ddeeffffffffdfc1edff854b4bb2ffc3edff886a6ab2ffc3c0d3ffffffffffc31baef8f8f8ffffc31f2a2a2a2ab2ffc3342f2f2f1cb2ffc3373737361cb2ffc3353535341cb2d8c0"
+   },
+   {
+    "width": 8,
+    "pixels": "1c7474747474741c2eadffffffffb02eeffffffffffffff0f7ff9036368dfffaf7ff94727292fffac3d5fffffffffffa19adfffffffffffa1e383838388dfffa312c2c2c208dfffa37373737208dfffa353535351f8dfff5"
+   },
+   {
+    "width": 9,
+    "pixels": "19c1ffffffffffd119d9f5ffffffffffffd9ffffbd949494b0ffffffffb4191919a4ffffffffc0999999b4ffffd4f1ffffffffffffff19c1ffffffffffffff198c8c8c8c8cacffff181919191919a4ffff131313131419a4ffff121212121419a4ffffffffffff1419a4ffff"
+   },
+   {
+    "width": 10,
+    "pixels": "1980ffffffffffff4819d9daffffffffffffd9cdfffff894949497ffffd8fffff22b191963ffffd8fffffa9999999cffffd8d4d5ffffffffffffffd81980ffffffffffffffd8197e8c8c8c8c90ffffd816191919191963ffffd812131313131863ffffd812121212121863ffffd8ff121212123963ffffd8"
+   },
+   {
+    "width": 9,
+    "pixels": "19c1ffffffffffd11993c6ffffffffffd493ffffefdadadae6ffffffffb4191919a4ffffffffb4535353a4ffffffffffffffffffffff49c1ffffffffffffff19c1d2d2d2d2dfffff191919191919a4ffff645a5a0a0a19a4ffff868686000719a4ffff868686000719a4ffffbebebe000719a4cbcb"
+   },
+   {
+    "width": 8,
+    "pixels": "41e8e8e8e8e87319bde8e8e8e8e8beb6e8e8676767b9e8c3e8e7342929b8e8c3e8e8e2e2e2e8e8c34be8e8e8e8e8e8c3418b8b8b8bbde8c32b29292919b8e8c37676766119b8e8c37676766119b8e8c37676766119adadad"
+   }
+  ],
+  "K": [
+   {
+    "width": 10,
+    "pixels": "ccffff7019191ee6ffffccffff7019afd9ffffffccffff7050afffffa094ccffffffffffffff8d19ccffffffffffc74c4b19ccffffffffffc7191719ccffffffffffcc19171accffffffffffd1595819ccffffffffffffff9219ccffff7043afffffb9a1ccffff7019afcdffffffccffff7019191be0ffff"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb4191919a4ffffffffb4196ad9e5ffffffffb4506affffd594ffffffffffffffd119ffffffffffff4d4c19ffffffffffff451717ffffffffffff4a1816ffffffffffff615919ffffffffffffffd619ffffb4436affffeca1ffffb4196acde3ffffffffb41919199dffff"
+   },
+   {
+    "width": 10,
+    "pixels": "fffff52e191960ffffdbfffff52e26d4d9ffffdbfffff55251eeffff9494ffffffffffffffff4b19ffffffffffff844c391affffffffffff8919171affffffffffff8c19161affffffffffff90593e19ffffffffffffffff5019fffff54947eeffffa5a1fffff52e26cccdffffdbfffff52e191959ffffdb"
+   },
+   {
+    "width": 10,
+    "pixels": "ccffff7018191ee6ffffccffff70199293ebffffccffff7019afffffdbdaccffffdbdbedffff8d19ccffffffffffcd928d19ccffffffffffc7191919ccffffffffffcb19151accffffffffffcf1b1919ccffffffffffffe29219ccffff928ab4ffff945bccffff7019afffffffffccffff70194142deffffc9cbcb7017111ec8cbcb"
+   },
+   {
+    "width": 9,
+    "pixels": "ffffb4191919a4ffffffffb4196a93afffffffffb4196affffffdafffff0dbdbffffd119ffffffffffff929219ffffffffffff451918ffffffffffff471713ffffffffffff4a1919ffffffffffffe9cf19ffffb98a90ffffd85bffffb4196affffffffffffb4193c4199ffffcbcbb41911199fcbcb"
+   }
+  ],
+  "M": [
+   {
+    "width": 16,
+    "pixels": "acd4d4d4a51920232922192fd4d4d4d4b3ffffffa91919191919192ff7ffffffb3ffffffc1a1a1201971a1a1ffffffffb3ffffffffffea201971ffffffffffffb3ffffffffffea6e6e88ffffffffffffb3ffffffffffffffffffffffffffffffb3ffffffffffffffffffffffffffffffb3ffffffffffffffffffffffffffffffb3ffffffdfcbcbe6ffcccbcbffffffffb3ffffffa91919b3ff621930f7ffffffb3ffffffa91919b3fb62192ff7ffffffb3ffffffa919192f311f192ff7ffffffb3ffffffa9191c191919192ff7ffffffb3ffffffa9192032322e192ff7ffffffb3ffffffa91920383830192ff7ffffffb3ffffffa91920383830192ff7ffffffb3ffffffa91920383830192ff7ffffffa6c4c4c4a11920383830192fc4c4c4c4"
+   },
+   {
+    "width": 9,
+    "pixels": "a4dda7191b192bd3dda4ddcfb83565b8dddda4dddddd8789dddddda4dddddddddddddddda4ddcbb4c6b5b4dddda4dda7199f6f2bd4dda4dda71a39322bd4dda4dda71a2a292bd4dda4dda71a312a2bd4dda4cea71a312a2bc9ce"
+   },
+   {
+    "width": 16,
+    "pixels": "b3ffffffa91919191f19192ff5ffffffb3ffffffa9222219191e223af7ffffffb3fffffffff3e2201971f3f3ffffffffb3ffffffffffea201971ffffffffffffb3ffffffffffffc2c2c6ffffffffffffb3ffffffffffffffffffffffffffffffb3ffffffffffffffffffffffffffffffb3ffffffffffffffffffffffffffffffb3ffffffb17777baff867777f9ffffffb3ffffffa91919b3ff62192ff7ffffffb3ffffffa919199caa62192ff7ffffffb3ffffffa91919191919192ff7ffffffb3ffffffa91923212122192ff7ffffffb3ffffffa91920383830192ff7ffffffb3ffffffa91920383830192ff7ffffffb3ffffffa91920383830192ff7ffffffb3ffffffa91920383830192ff7ffffff"
+   }
+  ]
+ }
+}

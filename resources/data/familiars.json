@@ -1,0 +1,3196 @@
+{
+ "about": "Familiars that can be met in the quest dungeons and raids of Bit Heroes: rarity, dungeons as [zone, dungeon], raid numbers. Used to fill the Auto Quest and Auto Raid familiar lists; the bot adds any familiar it meets that isn't listed.",
+ "source": "Bit Heroes Wiki (Fandom), page \"Familiar\": https://bit-heroes.fandom.com/wiki/Familiar (retrieved 2026-12-11)",
+ "credit": "Data compiled by the contributors of the Bit Heroes Wiki.",
+ "license": "Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0), https://creativecommons.org/licenses/by-sa/3.0/ . This file is an adaptation of the wiki's tables (names, rarities and locations extracted into JSON) and is shared under the same license. It is separate from the bot's code, which is not covered by this license.",
+ "familiars": {
+  "A2 Decimator": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     12,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Abernario": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    12
+   ]
+  },
+  "Aborn": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    17
+   ]
+  },
+  "Aeololo": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     17,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Afro Dita": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    15
+   ]
+  },
+  "Ahlpuch": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    11
+   ]
+  },
+  "Altepec": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     13,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Amby": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     5,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Amoaki": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     14,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Anatoli": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     15,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Anrie": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     10,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Archie": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     2,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Arczog": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     10,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Arex": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     17,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Astaroth": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    1
+   ]
+  },
+  "Astrogobby": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    16
+   ]
+  },
+  "Asunteng": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     14,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Auris": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     11,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "B.R.E.M": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     20,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Baga Baya": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     15,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Bargz": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    3
+   ]
+  },
+  "Basitrom": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    9
+   ]
+  },
+  "Bassaux": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     16,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Batty": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     1,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Baumo": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     2,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Bebemenz": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Bhirkund": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     14,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Birdsworth": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     20,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Bitos": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     15,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Blemb": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     6,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Blergh": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     15,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Blobspore": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    16
+   ]
+  },
+  "Blori": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     10,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Blubber": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     2,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Bob": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "BooBoo": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     1,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Brimby": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     7,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Broky": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     20,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Bromm": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     2,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Brute": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     5,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Bully": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    3
+   ]
+  },
+  "Cachicken Totem": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     20,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Caereni": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     15,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Calaveragh": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     15,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Callumcane": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    10
+   ]
+  },
+  "Calverang": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     10,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "CandelaBros": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Cap Kids": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    7
+   ]
+  },
+  "Capt. Woodbeard": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    3
+   ]
+  },
+  "Captain Babosha": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     18,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Carbonor": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     16,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Cerulle": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     11,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Chaac": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     13,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Chewy": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     6,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Chichén": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    11
+   ]
+  },
+  "Chilro": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     10,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Chooc": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     18,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Cicada": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    14
+   ]
+  },
+  "Ciro Fer Kraa": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    18
+   ]
+  },
+  "Clonatronix9000": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     18,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Clouby": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    6
+   ]
+  },
+  "Cluchick": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     20,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "ColoraTrix": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     19,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Colorteebee": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     18,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Columbus": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    6
+   ]
+  },
+  "Conan": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     5,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Copacatil": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     13,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Cramlich Force": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Crum": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    6
+   ]
+  },
+  "Cualpalli": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     13,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Cyclets": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    15
+   ]
+  },
+  "Cyclonius": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    10
+   ]
+  },
+  "DaBadge": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     16,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Daneis": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    9
+   ]
+  },
+  "Davidator": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     19,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Davirek": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    8
+   ]
+  },
+  "Digenia": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     14,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Dilgrair": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     12,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Dina": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     3,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Disearth": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    16
+   ]
+  },
+  "Dourgok": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     11,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Dr Berdot": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     12,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Dr Ediblegh": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     18,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Dr. Huther": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     20,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Dr. Newther": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     20,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Driffin": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    2
+   ]
+  },
+  "Dripgo": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    8
+   ]
+  },
+  "Drogginz": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Dryad": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Dunagh": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    16
+   ]
+  },
+  "Duobomz": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    4
+   ]
+  },
+  "Dwatenna": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     10,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Elel": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     10,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Emmyt": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Enenra": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    8
+   ]
+  },
+  "Equos": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     15,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Es'Skeleto": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     1,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Espanior": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     19,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Faltin": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    13
+   ]
+  },
+  "Ferumar": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    12
+   ]
+  },
+  "Fido": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     17,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Findle": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Firulino": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    12
+   ]
+  },
+  "Flametalon": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     11,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Flitty": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    6
+   ]
+  },
+  "Flixie": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    7
+   ]
+  },
+  "Flothra": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    10
+   ]
+  },
+  "Flurgie": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Frathena": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     14,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "FREH": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     19,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Gak": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     2,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Gala": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    7
+   ]
+  },
+  "Gargarax": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     17,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Gelvins": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    5
+   ]
+  },
+  "Gemm": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     2,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Geordi": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     19,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Georgius": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    17
+   ]
+  },
+  "Gobbium": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    15
+   ]
+  },
+  "Gobborco": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    17
+   ]
+  },
+  "Gobby": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [],
+   "anywhere": true
+  },
+  "Gobby Ranger": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    10
+   ]
+  },
+  "Gobelux": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    9
+   ]
+  },
+  "Gobiyaki": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    18
+   ]
+  },
+  "Gokned": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     11,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Golum": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Gonnuthon": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    9
+   ]
+  },
+  "Googamenz": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Gorbon": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    7
+   ]
+  },
+  "Gorby": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    7
+   ]
+  },
+  "Gorgonia": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     17,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Gorobot": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     16,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Gotapatents": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     18,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Gothra Shaman": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     20,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Grampz": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     2,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Grimolf": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    13
+   ]
+  },
+  "Grimz": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     1,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Grunturgh": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     15,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Haefest": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     15,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Haltreo": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     12,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Hanfarin": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    12
+   ]
+  },
+  "Hest": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     17,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Huey": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    17
+   ]
+  },
+  "Hulocoatl": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     13,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Igneous": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    8
+   ]
+  },
+  "Inti": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    11
+   ]
+  },
+  "Itzaná": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     13,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Ives": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     3,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "J3-17": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    4
+   ]
+  },
+  "Jack": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    3
+   ]
+  },
+  "Jeb": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     3,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Jeevika": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     12,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Jerry Claypol": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     16,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Jubol": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     12,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Juice": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     3,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Jumperlax": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    14
+   ]
+  },
+  "Jurvis": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     12,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Kakunapac": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    11
+   ]
+  },
+  "Kaleido": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    2
+   ]
+  },
+  "Kici": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    18
+   ]
+  },
+  "Kinixh": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     13,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Knigmane": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     10,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Korzamin": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     11,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Kov'alg": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Krablam": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     18,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Krackers": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    3
+   ]
+  },
+  "Krispy": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     20,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Kroger": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Krusty": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     1,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Lady Spin": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    14
+   ]
+  },
+  "Larzhul": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     6,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Leftraru": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     19,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Lermes Binner": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     17,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Lev": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     15,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Lilgator": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    14
+   ]
+  },
+  "Lmaorgh": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     15,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Lord Cerulean": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     1,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Luminous": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    9
+   ]
+  },
+  "Lutreakara": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     12,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Mananan": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     19,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Marm": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Marvin": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "MaxMax": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     18,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Mazaco": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     13,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "McGobblestein": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     2,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Mechanika": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     16,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Melica": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     14,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Melmarn": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     10,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Melv'guin": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     5,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Melvins": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     3,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Menvin": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     10,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Mer'lan": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     1,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Merk": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     19,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Mimzy": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    2
+   ]
+  },
+  "Mistral": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     11,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Moghur": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     6,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Moliere": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     20,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Mooby": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     18,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Mr. Wasson": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     3,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Mummih": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     5,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Mushomuno": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     14,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Naginee": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     3,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Nan": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     19,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Negrim": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     6,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Nehtotiliz": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     13,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Neila": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     3,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Neistall": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    12
+   ]
+  },
+  "Nemean": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     17,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Nerrocen": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     14,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Neutromixolizer Z": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     12,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Nock": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     3,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Nosdoodoo": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     3,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Oevor": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    2
+   ]
+  },
+  "Ohco": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     13,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Olxa": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    1
+   ]
+  },
+  "Opo": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     6,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Ourlak": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     11,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Patches": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     4,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Pengey": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     2,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Phony": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     17,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Pichi": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    18
+   ]
+  },
+  "Pizzananax": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     18,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Poiroton": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     16,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Poke": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Pomp Drillo": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     16,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Porteriuz": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     20,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Primadur": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     14,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Prof. Oak": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Quirrel": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     3,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Ragnar": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    1
+   ]
+  },
+  "Rexie": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Rhida": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     14,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Rills": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     3,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "RoboMax - 6000": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    4
+   ]
+  },
+  "Robosawa": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     18,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Rosthai": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    17
+   ]
+  },
+  "Roy": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Rugumz": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "S.O.S X911": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     12,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Saerebrum": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     4,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Samark": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     10,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Sammy": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     4,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Sarbrin": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     19,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Scorpius": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Scuttlez": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Sha'Man": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     2,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Shade": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    1
+   ]
+  },
+  "Shrump": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Sitra": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     5,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Skubby": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    8
+   ]
+  },
+  "Solarsun": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     12,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Solbi": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    13
+   ]
+  },
+  "Sprout": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    6
+   ]
+  },
+  "Squib": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    1
+   ]
+  },
+  "Staeus": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Steamby": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    14
+   ]
+  },
+  "Stumpie": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     6,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Su-Zhanha": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    15
+   ]
+  },
+  "Sugg": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     2,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Svirnan": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    5
+   ]
+  },
+  "Svirnic": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    5
+   ]
+  },
+  "Tealk": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     5,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Tecoatl": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    11
+   ]
+  },
+  "Terra": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Thanates": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     17,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "The Gooz": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     7,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "The Trilogy": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Thebes": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     17,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Thikad Mul": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     14,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Thutrumech": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     12,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Tibourke": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     20,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Tiriro": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     15,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Tlateochi": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     13,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Toadiner": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    16
+   ]
+  },
+  "Tomor": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     19,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Torlim": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Toruyy": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    13
+   ]
+  },
+  "Trelpin": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Trolf": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     10,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Trombolini": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     16,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Truago": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     11,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Tubbo": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     1,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Tukatuks": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     19,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Twinkor": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     16,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Uggs": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Ulvar": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    13
+   ]
+  },
+  "Urnamaz": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     11,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Uzum": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    15
+   ]
+  },
+  "Vape": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     11,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Varlos": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     6,
+     3
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Vedaire": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     7,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Vernecilo": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     16,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Vicky": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Violace": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    2
+   ]
+  },
+  "Volazord": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    10
+   ]
+  },
+  "Vurd": {
+   "rarity": "common",
+   "dungeons": [
+    [
+     14,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Wadus": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    18
+   ]
+  },
+  "Warty": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     4,
+     2
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Washi": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     18,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Wes": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     16,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Wingo": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     6,
+     1
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "Winslow": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     7,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  },
+  "X4-Gombo": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    4
+   ]
+  },
+  "Xanthin": {
+   "rarity": "epic",
+   "dungeons": [],
+   "raids": [
+    5
+   ]
+  },
+  "XL-Ombis 400": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    4
+   ]
+  },
+  "Xozgath": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     11,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Yeti": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     2,
+     1
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Yumkaax": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     13,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Zol": {
+   "rarity": "legendary",
+   "dungeons": [],
+   "raids": [
+    5
+   ]
+  },
+  "Zonda": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     17,
+     3
+    ]
+   ],
+   "raids": []
+  },
+  "Zorg": {
+   "rarity": "rare",
+   "dungeons": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ],
+   "raids": []
+  },
+  "Zorul": {
+   "rarity": "epic",
+   "dungeons": [
+    [
+     5,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "raids": []
+  }
+ }
+}

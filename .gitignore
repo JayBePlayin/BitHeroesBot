@@ -1,0 +1,35 @@
+# Python and build leftovers
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# Personal data. The bot keeps it in %APPDATA%\BitHeroes-Bot, never in this folder; these lines stop a copy
+# from being shared by mistake
+settings.json
+*_settings.json
+session.json
+known_tiers.json
+learned_familiars.json
+logs/
+recaps/
+Recaps/
+Recap_*.html
+Recap_*.txt
+activity_*.txt
+stuck_*.png
+*.log
+Player.log
+Player-prev.log
+kongregate.*.data
+
+# A copy of Tesseract placed next to the exe (the bot ships its own in resources/ocr)
+/ocr/
+
+# The built program: download it from the Releases page, or build it with python -m tools.build
+BitHeroesBot.exe
+*.zip

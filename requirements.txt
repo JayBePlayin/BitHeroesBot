@@ -1,0 +1,14 @@
+# What the bot needs to run from source (python -m bitbot) and to build BitHeroesBot.exe (python -m tools.build).
+# Tested with Python 3.15 on Windows 10/11.
+customtkinter==5.2.1
+mss==10.2.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+psutil==7.2.2
+pytesseract==0.3.13
+pywin32==312
+
+# Building and testing only
+pyinstaller==6.22.3
+pytest==9.2.0
